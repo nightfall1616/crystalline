@@ -991,11 +991,13 @@ ElmAfterTheftText6:
 	done
 
 ElmStudyingEggText:
-	text "Babcock: Don't give"
-	line "up! I'll call if"
+	text "Still studying"
+	line "the egg. I've"
+	cont "filled three"
+	cont "notebooks."
 
-	para "I learn anything"
-	line "about that EGG!"
+	para "No conclusions."
+	line "Just questions."
 	done
 
 ElmAideHasEggText:
@@ -1015,70 +1017,55 @@ ElmAideHasEggText:
 	done
 
 ElmWaitingEggHatchText:
-	text "Babcock: Hey, has that"
-	line "EGG changed any?"
+	text "Has the egg"
+	line "hatched yet?"
+
+	para "No? Keep walking."
+	line "It's a function"
+	cont "of steps."
 	done
 
 ElmThoughtEggHatchedText:
-	text "<PLAY_G>? I thought"
-	line "the EGG hatched."
+	text "<PLAY_G>! Did"
+	line "the egg hatch?"
 
-	para "Where is the"
-	line "#MON?"
+	para "...No? I'd have"
+	line "sworn my math"
+	cont "said today."
 	done
 
 ShowElmTogepiText1:
-	text "Babcock: <PLAY_G>, you"
-	line "look great!"
+	text "It hatched! A"
+	line "TOGEPI!"
 	done
 
 ShowElmTogepiText2:
-	text "What?"
-	line "That #MON!?!"
+	text "It's happy. It's"
+	line "always happy."
+
+	para "That's not"
+	line "statistically"
+	cont "possible."
 	done
 
 ShowElmTogepiText3:
-	text "The EGG hatched!"
-	line "So, #MON are"
-	cont "born from EGGS…"
-
-	para "No, perhaps not"
-	line "all #MON are."
-
-	para "Wow, there's still"
-	line "a lot of research"
-	cont "to be done."
+	text "I'll write a paper"
+	line "on it. You'll be"
+	cont "in the footnotes."
 	done
 
 ElmGiveEverstoneText1:
-	text "Thanks, <PLAY_G>!"
-	line "You're helping"
-
-	para "unravel #MON"
-	line "mysteries for us!"
-
-	para "I want you to have"
-	line "this as a token of"
-	cont "our appreciation."
+	text "Take this as"
+	line "thanks."
 	done
 
 ElmGiveEverstoneText2:
-	text "That's an"
-	line "EVERSTONE."
+	text "An EVERSTONE."
+	line "It stops a #MON"
+	cont "from evolving."
 
-	para "Some species of"
-	line "#MON evolve"
-
-	para "when they grow to"
-	line "certain levels."
-
-	para "A #MON holding"
-	line "the EVERSTONE"
-	cont "won't evolve."
-
-	para "Give it to a #-"
-	line "MON you don't want"
-	cont "to evolve."
+	para "Some things are"
+	line "fine as they are."
 	done
 
 ElmText_CallYou:

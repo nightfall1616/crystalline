@@ -1,200 +1,186 @@
 ElmPhoneHealYourMonText:
 	text "Hello, <PLAY_G>?"
 
-	para "Try not to overdo"
-	line "it."
+	para "It's MR.BABCOCK."
+	line "Pacing matters."
 
-	para "Be sure to heal"
-	line "your #MON if"
-	cont "they are hurt."
+	para "Heal your #MON"
+	line "before they hit"
+	cont "zero. Not after."
 	done
 
 ElmPhoneSawMrPokemonText:
 	text "Hello, <PLAY_G>?"
 
-	para "Did you meet MR."
-	line "#MON? Great!"
-	cont "Come back safely!"
+	para "Met MR.#MON?"
+	line "Good. Now come"
+	cont "back. Same path,"
+	cont "reversed."
 	done
 
 ElmPhonePokemonStolenText:
-	text "<PLAY_G>? I'm very"
-	line "upset now."
+	text "<PLAY_G>? It's"
+	line "MR.BABCOCK."
 
-	para "We had a #MON"
-	line "stolen from here."
+	para "A #MON was"
+	line "stolen from my"
+	cont "lab."
 
-	para "How could anyone"
-	line "do that?"
+	para "One subtracted"
+	line "from three. I"
+	cont "can't stop doing"
+	cont "the math."
 	done
 
 ElmPhoneCheckingTheEggText:
 	text "Hello, <PLAY_G>?"
 
-	para "We're checking the"
-	line "EGG now. It does"
+	para "We're checking"
+	line "the EGG now."
 
-	para "appear to be a"
-	line "#MON EGG."
+	para "Hypothesis: it's"
+	line "a #MON EGG."
+	cont "Confidence: high."
 	done
 
 ElmPhoneAssistantText:
 	text "Hello, <PLAY_G>?"
 
-	para "Did you see my"
-	line "assistant? He's at"
+	para "My TA is at the"
+	line "#MON CENTER in"
+	cont "VIOLET CITY."
 
-	para "the #MON CENTER"
-	line "in VIOLET CITY."
+	para "He's holding"
+	line "something. Don't"
+	cont "let him drop it."
 	done
 
 ElmPhoneHowIsTheEggText:
 	text "Hello, <PLAY_G>?"
 
-	para "How's the EGG? Has"
-	line "anything changed?"
+	para "How's the EGG?"
+	line "Any change in"
+	cont "temperature?"
 
-	para "If anything hap-"
-	line "pens, please call."
+	para "Report anything."
+	line "Data is data."
 	done
 
 ElmPhoneEggHatchedText:
 	text "Hello, <PLAY_G>?"
 	line "How is the EGG?"
 
-	para "What? It hatched?"
-	line "Wow! What kind of"
-	cont "#MON is it?"
+	para "It HATCHED?"
+	line "Into what? No,"
+	cont "don't tell me."
 
-	para "Please come show"
-	line "me now!"
+	para "Bring it here."
+	line "I want to see it"
+	cont "myself."
 	done
 
 ElmPhoneDiscoveredHatchTimeText:
 	text "Hello, <PLAY_G>?"
 
-	para "I just made a new"
-	line "discovery."
+	para "New finding:"
+	line "hatch time isn't"
+	cont "a constant."
 
-	para "The time it takes"
-	line "for an EGG to"
-
-	para "hatch depends on"
-	line "the #MON."
+	para "It depends on"
+	line "the #MON. A"
+	cont "variable, after"
+	cont "all."
 	done
 
 ElmPhoneInvestigatingEggMovesText:
 	text "Hello, <PLAY_G>?"
 
-	para "It's still a"
-	line "mystery what kinds"
+	para "Hatched #MON"
+	line "sometimes know"
+	cont "odd moves."
 
-	para "of moves hatched"
-	line "#MON have."
-
-	para "We're investigat-"
-	line "ing that now."
+	para "Inherited from"
+	line "the parents? I'm"
+	cont "testing it now."
 	done
 
 ElmPhoneDiscoveredPokerusText:
 	text "Hello, <PLAY_G>?"
 
-	para "I discovered an"
-	line "odd thing."
+	para "I found something"
+	line "odd. It's called"
+	cont "#RUS."
 
-	para "Apparently there's"
-	line "something called"
+	para "It spreads fast."
+	line "Exponentially,"
+	cont "in fact."
 
-	para "#RUS that in-"
-	line "fects #MON."
+	para "It doesn't hurt"
+	line "anyone, and it"
+	cont "fades with time."
 
-	para "Yes, it's like a"
-	line "virus, so it's"
-	cont "called #RUS."
+	para "An exponential"
+	line "that decays. My"
+	cont "favorite kind."
 
-	para "It multiplies fast"
-	line "and infects other"
-
-	para "#MON too. But"
-	line "that's all."
-
-	para "It doesn't seem to"
-	line "do anything, and"
-
-	para "it goes away over"
-	line "time."
-
-	para "I guess it's"
-	line "nothing to worry"
-	cont "about. Bye!"
+	para "Bye!"
 	done
 
 ElmPhoneDisasterText:
 	text "H-hello? <PLAY_G>?"
 	line "It's a disaster!"
 
-	para "Uh, um, it's just"
-	line "terrible!"
+	para "The numbers don't"
+	line "add up. One is"
+	cont "missing."
 
-	para "What should I do?"
-	line "It… Oh, no…"
-
-	para "Please get back"
+	para "Please come back"
 	line "here now!"
 	done
 
 ElmPhoneEggAssistantText:
-	text "Hello, <PLAY_G>? We"
-	line "discovered some-"
+	text "Hello, <PLAY_G>?"
+	line "We found out"
+	cont "something about"
+	cont "the EGG!"
 
-	para "thing about the"
-	line "EGG!"
+	para "My TA is at the"
+	line "#MON CENTER in"
+	cont "VIOLET CITY."
 
-	para "My assistant is at"
-	line "the #MON CENTER"
-
-	para "in VIOLET CITY. "
-	line "Could you talk to"
-	cont "him?"
+	para "Could you talk"
+	line "to him?"
 	done
 
 ElmPhoneRadioTowerRocketTakeoverText:
 	text "<PLAY_G>, how are"
 	line "things going?"
 
-	para "I called because"
-	line "something weird is"
+	para "The radio is"
+	line "talking about"
+	cont "TEAM ROCKET."
 
-	para "happening with the"
-	line "radio broadcasts."
+	para "Three years ago,"
+	line "they disappeared."
 
-	para "They were talking"
-	line "about TEAM ROCKET."
+	para "Things that"
+	line "disappear don't"
+	cont "usually come back"
+	cont "on their own."
 
-	para "<PLAY_G>, do you"
-	line "know anything"
-	cont "about it?"
-
-	para "Maybe TEAM ROCKET"
-	line "has returned. No,"
-
-	para "that just can't"
-	line "be true."
-
-	para "Sorry to bug you."
-	line "Take care!"
+	para "<PLAY_G>, be"
+	line "careful."
 	done
 
 ElmPhoneGiftText:
 	text "Hello, <PLAY_G>?"
 
 	para "I have something"
-	line "here for you."
+	line "for you. Don't"
+	cont "ask what."
 
-	para "Could you swing by"
-	line "my LAB?"
-
-	para "See you later!"
+	para "Swing by my LAB."
+	line "I'll be grading."
 	done
 
 ElmPhoneGotAholdOfSomethingNeatText:
@@ -204,8 +190,7 @@ ElmPhoneGotAholdOfSomethingNeatText:
 	para "I got ahold of"
 	line "something neat."
 
-	para "Swing by my LAB"
-	line "and pick it up!"
-
-	para "See you later!"
+	para "Come by the LAB."
+	line "No homework"
+	cont "attached. Promise."
 	done
