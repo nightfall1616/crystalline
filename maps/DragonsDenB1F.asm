@@ -208,7 +208,7 @@ ClairText_Wait:
 	done
 
 ClairText_GiveDragonbreathDragonDen:
-	text "CLAIR: I'm sorry"
+	text "Faust: I'm sorry"
 	line "about this."
 
 	para "Here, take this as"
@@ -245,7 +245,7 @@ ClairText_NoRoom:
 	done
 
 ClairText_WhatsTheMatterDragonDen:
-	text "CLAIR: What's the"
+	text "Faust: What's the"
 	line "matter? Aren't you"
 
 	para "going on to the"

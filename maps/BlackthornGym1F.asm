@@ -148,85 +148,79 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "I am CLAIR."
+	text "Faust has been"
+	line "expecting you."
 
-	para "The world's best"
-	line "dragon master."
+	para "Faust knows the"
+	line "outcome of this"
+	cont "battle already."
 
-	para "I can hold my own"
-	line "against even the"
+	para "Faust also knows"
+	line "dragon #MON"
+	cont "better than anyone"
 
-	para "#MON LEAGUE's"
-	line "ELITE FOUR."
+	para "in this region."
+	line "Possibly any"
+	cont "region."
 
-	para "Do you still want"
-	line "to take me on?"
-
-	para "…Fine."
-	line "Let's do it!"
-
-	para "As a GYM LEADER,"
-	line "I will use my full"
-
-	para "power against any"
-	line "opponent!"
+	para "Faust will not"
+	line "hold back. That"
+	cont "would be"
+	cont "inefficient."
 	done
 
 ClairWinText:
-	text "I lost?"
+	text "…"
 
-	para "I don't believe"
-	line "it. There must be"
-	cont "some mistake…"
+	para "Faust's prediction"
+	line "contained an"
+	cont "error."
+
+	para "Faust will review"
+	line "the calculations."
 	done
 
 ClairText_GoToDragonsDen:
-	text "I won't admit"
-	line "this."
+	text "Faust does not"
+	line "concede this."
 
-	para "I may have lost,"
-	line "but you're still"
+	para "You won. That is"
+	line "a fact. It is not"
+	cont "yet a conclusion."
 
-	para "not ready for the"
-	line "#MON LEAGUE."
+	para "Behind this GYM"
+	line "is DRAGON'S DEN."
 
-	para "I know. You should"
-	line "take the dragon"
-	cont "user challenge."
+	para "At its center is"
+	line "a shrine. Go."
 
-	para "Behind this GYM is"
-	line "a place called"
-	cont "DRAGON'S DEN."
+	para "Prove to the"
+	line "elder that your"
+	cont "ideals are not"
+	cont "lazy."
 
-	para "There is a small"
-	line "shrine at its"
-
-	para "center."
-	line "Go there."
-
-	para "If you can prove"
-	line "that you've lost"
-
-	para "your lazy ideals,"
-	line "I will recognize"
-
-	para "you as a trainer"
-	line "worthy of a GYM"
-	cont "BADGE!"
+	para "Then Faust will"
+	line "recognize you."
+	cont "Probably."
 	done
 
 ClairText_TooMuchToExpect:
-	text "What's the matter?"
+	text "Is something the"
+	line "matter?"
 
-	para "Is it too much to"
-	line "expect of you?"
+	para "Faust expected"
+	line "more of you."
+	cont "Faust is rarely"
+	cont "wrong twice."
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "You've kept me"
-	line "waiting!"
+	text "You kept Faust"
+	line "waiting. Faust"
+	cont "had predicted"
+	cont "that too."
 
-	para "Here! Take this!"
+	para "Here. Take this."
 	done
 
 BlackthornGymText_ReceivedTM24:
@@ -235,105 +229,91 @@ BlackthornGymText_ReceivedTM24:
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "That contains"
-	line "DRAGONBREATH."
+	text "DRAGONBREATH."
 
-	para "No, it doesn't"
-	line "have anything to"
-	cont "do with my breath."
+	para "No, it is not"
+	line "actual dragon's"
+	cont "breath."
 
-	para "If you don't want"
-	line "it, you don't have"
-	cont "to take it."
+	para "Faust anticipated"
+	line "that question."
 	done
 
 BlackthornGymClairText_BagFull:
-	text "What is this? You"
-	line "don't have room?"
+	text "Your bag is full."
+	line "Faust is not"
+	cont "surprised."
 	done
 
 BlackthornGymClairText_League:
-	text "What's the matter?"
+	text "The #MON LEAGUE"
+	line "is east of NEW"
+	cont "BARK TOWN."
 
-	para "Aren't you headed"
-	line "to the #MON"
-	cont "LEAGUE?"
+	para "SURF east. The"
+	line "route is hard."
 
-	para "Don't you know"
-	line "where it is?"
+	para "Do not lose."
+	line "If you lose, it"
+	cont "reflects poorly"
+	cont "on Faust."
 
-	para "From here, go to"
-	line "NEW BARK TOWN."
+	para "Faust knows you"
+	line "won't. Faust is"
+	cont "always right."
 
-	para "Then SURF east."
-	line "The route there is"
-	cont "very tough."
-
-	para "Don't you dare"
-	line "lose at the #-"
-	cont "MON LEAGUE!"
-
-	para "If you do, I'll"
-	line "feel even worse"
-
-	para "about having lost"
-	line "to you!"
-
-	para "Give it every-"
-	line "thing you've got."
+	para "…Mostly."
 	done
 
 CooltrainermPaulSeenText:
-	text "Your first battle"
-	line "against dragons?"
-
-	para "I'll show you how"
-	line "tough they are!"
+	text "First time facing"
+	line "dragons? Faust"
+	cont "predicted this."
 	done
 
 CooltrainermPaulBeatenText:
-	text "My dragon #MON"
-	line "lost?"
+	text "My dragons lost?"
+	line "Faust didn't"
+	cont "predict THAT."
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "LANCE told you"
-	line "that he'd like to"
+	text "LANCE wants to"
+	line "see you again?"
 
-	para "see you again?"
-	line "Not a chance!"
+	para "Faust says he"
+	line "talks too much."
 	done
 
 CooltrainermMikeSeenText:
 	text "My chance of"
-	line "losing? Not even"
-	cont "one percent!"
+	line "losing? Faust"
+	cont "says zero."
 	done
 
 CooltrainermMikeBeatenText:
-	text "That's odd."
+	text "Faust was wrong."
+	line "Don't tell her."
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "I know my short-"
-	line "comings now."
+	text "Faust knows a lot."
+	line "She doesn't know"
+	cont "everything."
 
-	para "Thanks for showing"
-	line "me!"
+	para "Don't tell her"
+	line "that either."
 	done
 
 CooltrainerfLolaSeenText:
-	text "Dragons are sacred"
-	line "#MON."
+	text "Dragons are"
+	line "sacred #MON."
 
-	para "They are full of"
-	line "life energy."
+	para "Faust says they"
+	line "know more than"
+	cont "people do."
 
-	para "If you're not"
-	line "serious, you won't"
-
-	para "be able to beat"
-	line "them."
+	para "Except Faust."
 	done
 
 CooltrainerfLolaBeatenText:
@@ -342,46 +322,42 @@ CooltrainerfLolaBeatenText:
 
 CooltrainerfLolaAfterBattleText:
 	text "Dragons are weak"
-	line "against dragon-"
-	cont "type moves."
+	line "to dragon-type"
+	cont "moves."
+
+	para "Faust told me"
+	line "that. Twice."
 	done
 
 BlackthornGymGuideText:
 	text "Yo! CHAMP in"
 	line "making!"
 
-	para "It's been a long"
-	line "journey, but we"
+	para "Last GYM! Count"
+	line "on me!"
 
-	para "are almost done!"
-	line "Count on me!"
+	para "Faust uses the"
+	line "sacred dragon-"
+	cont "type #MON."
 
-	para "CLAIR uses the"
-	line "mythical and sac-"
-	cont "red dragon-type"
-	cont "#MON."
+	para "She'll tell you"
+	line "she already knows"
+	cont "how it ends."
 
-	para "You can't damage"
-	line "them very easily."
-
-	para "But you know,"
-	line "they're supposed"
-
-	para "to be weak against"
-	line "ice-type moves."
+	para "Ice-type moves"
+	line "might change her"
+	cont "mind."
 	done
 
 BlackthornGymGuideWinText:
-	text "You were great to"
-	line "beat CLAIR!"
+	text "You beat Faust!"
 
-	para "All that's left is"
-	line "the #MON LEAGUE"
-	cont "challenge."
+	para "She'll say she"
+	line "predicted it."
+	cont "She didn't."
 
-	para "You're on the way"
-	line "to becoming the"
-	cont "#MON CHAMPION!"
+	para "Next: the #MON"
+	line "LEAGUE!"
 	done
 
 BlackthornGym1F_MapEvents:
