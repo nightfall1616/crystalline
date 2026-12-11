@@ -178,52 +178,45 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to"
-	line "have come."
+	text "Tick… tock…"
 
-	para "Here in ECRUTEAK,"
-	line "#MON have been"
-	cont "revered."
+	para "(The GYM LEADER's"
+	line "head is a clock."
+	cont "It's ticking.)"
 
-	para "It's said that a"
-	line "rainbow-colored"
+	para "Oh! Sorry. Most"
+	line "people can't"
+	cont "understand me."
 
-	para "#MON will come"
-	line "down to appear"
+	para "I'm DANTE. I lead"
+	line "this GYM. Barely."
 
-	para "before a truly"
-	line "powerful trainer."
+	para "They say a bird"
+	line "of rainbow light"
+	cont "waits above the"
+	cont "clouds."
 
-	para "I believed that"
-	line "tale, so I have"
+	para "I've been walking"
+	line "downward my whole"
+	cont "life to find it."
 
-	para "secretly trained"
-	line "here all my life."
+	para "...That's the"
+	line "wrong direction,"
+	cont "isn't it?"
 
-	para "As a result, I can"
-	line "now see what"
-	cont "others cannot."
-
-	para "Just a bit more…"
-
-	para "With a little"
-	line "more, I could see"
-
-	para "a future in which"
-	line "I meet the #MON"
-	cont "of rainbow colors."
-
-	para "You're going to"
-	line "help me reach that"
-	cont "level!"
+	para "Tick. Help me"
+	line "find the way up."
 	done
 
 MortyWinLossText:
-	text "I'm not good"
-	line "enough yet…"
+	text "Tick-tock… Ah."
 
-	para "All right. This"
-	line "BADGE is yours."
+	para "I'd rewind this"
+	line "if I could. I"
+	cont "won't."
+
+	para "Here. The BADGE"
+	line "is yours."
 	done
 
 Text_ReceivedFogBadge:
@@ -232,76 +225,69 @@ Text_ReceivedFogBadge:
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having FOG-"
-	line "BADGE, #MON up"
+	text "FOGBADGE. #MON"
+	line "up to L50 will"
+	cont "obey you."
 
-	para "to L50 will obey"
-	line "you."
+	para "And #MON with"
+	line "SURF can use it"
+	cont "anytime."
 
-	para "Also, #MON that"
-	line "know SURF will be"
-
-	para "able to use that"
-	line "move anytime."
-
-	para "I want you to have"
-	line "this too."
+	para "Tick. One more"
+	line "thing."
 	done
 
 MortyText_ShadowBallSpeech:
-	text "It's SHADOW BALL."
-	line "It causes damage"
+	text "SHADOW BALL."
+	line "It hurts, and can"
+	cont "lower SPCL.DEF."
 
-	para "and may reduce"
-	line "SPCL.DEF."
+	para "My SINNERS would"
+	line "call it dramatic."
 
-	para "Use it if it"
-	line "appeals to you."
+	para "They'd be right."
 	done
 
 MortyFightDoneText:
-	text "I see…"
+	text "Tick… tock…"
 
-	para "Your journey has"
-	line "taken you to far-"
-	cont "away places."
+	para "You've walked"
+	line "farther than me."
+	cont "In fewer steps."
 
-	para "And you have wit-"
-	line "nessed much more"
-	cont "than I."
-
-	para "I envy you for"
-	line "that…"
+	para "I envy that."
+	line "...Don't tell"
+	cont "anyone."
 	done
 
+
 SageJeffreySeenText:
-	text "I spent the spring"
-	line "with my #MON."
+	text "Spring, summer,"
+	line "fall, winter."
 
-	para "Then summer, fall"
-	line "and winter…"
+	para "The leader's clock"
+	line "ticks through all"
+	cont "of them."
 
-	para "Then spring came"
-	line "again. We have"
-
-	para "lived together"
-	line "for a long time."
+	para "We've stopped"
+	line "noticing."
 	done
 
 SageJeffreyBeatenText:
-	text "Wins and losses, I"
-	line "experienced both."
+	text "Wins and losses."
+	line "Tick, tock."
 	done
 
 SageJeffreyAfterBattleText:
-	text "Where did #MON"
-	line "come from?"
+	text "Does his clock"
+	line "ever stop? I've"
+	cont "never heard it."
 	done
 
 SagePingSeenText:
-	text "Can you inflict"
-	line "any damage on our"
-	cont "#MON?"
+	text "Can your attacks"
+	line "even reach our"
+	cont "ghosts?"
 	done
 
 SagePingBeatenText:
@@ -309,16 +295,19 @@ SagePingBeatenText:
 	done
 
 SagePingAfterBattleText:
-	text "We use only ghost-"
-	line "type #MON."
+	text "Our ghosts don't"
+	line "feel normal-type"
+	cont "attacks at all."
 
-	para "No normal-type"
-	line "attack can harm"
-	cont "them!"
+	para "Like the leader"
+	line "and criticism."
 	done
 
 MediumMarthaSeenText:
-	text "I shall win!"
+	text "Abandon all hope!"
+
+	para "...Kidding. I just"
+	line "like saying it."
 	done
 
 MediumMarthaBeatenText:
@@ -326,16 +315,18 @@ MediumMarthaBeatenText:
 	done
 
 MediumMarthaAfterBattleText:
-	text "The one who wants"
-	line "to win most--will!"
+	text "Nine circles in"
+	line "this GYM. Well."
+	cont "Nine tiles."
 	done
 
 MediumGraceSeenText:
-	text "Stumped by our in-"
-	line "visible floor?"
+	text "Lost in a dark"
+	line "wood? Or just our"
+	cont "invisible floor?"
 
-	para "Defeat me if you"
-	line "want a hint!"
+	para "Beat me for a"
+	line "hint!"
 	done
 
 MediumGraceBeatenText:
@@ -343,43 +334,41 @@ MediumGraceBeatenText:
 	done
 
 MediumGraceAfterBattleText:
-	text "Fine. I shall tell"
-	line "you the secret of"
+	text "Fine. The secret"
+	line "of the floor:"
 
-	para "the invisible"
-	line "floor."
-
-	para "The path is right"
-	line "before our eyes!"
+	para "The straight path"
+	line "is right before"
+	cont "your eyes."
 	done
 
 EcruteakGymGuideText:
-	text "The trainers here"
-	line "have secret mo-"
-	cont "tives."
+	text "Hear that ticking?"
+	line "That's the leader."
 
-	para "If you win, they"
-	line "may tell you some"
-
-	para "deep secrets about"
-	line "ECRUTEAK."
+	para "Win, and the"
+	line "trainers here may"
+	cont "share secrets"
+	cont "about ECRUTEAK."
 	done
 
 EcruteakGymGuideWinText:
 	text "Whew, <PLAYER>."
 	line "You did great!"
 
-	para "I was cowering in"
-	line "the corner out of"
-	cont "pure terror!"
+	para "I was hiding in"
+	line "the corner. The"
+	cont "ticking scares me."
 	done
 
 EcruteakGymClosedText:
-	text "MORTY, the GYM"
+	text "DANTE, the GYM"
 	line "LEADER, is absent."
 
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "He went to the"
+	line "BURNED TOWER. To"
+	cont "look downward,"
+	cont "again."
 
 	para "Hohohoho."
 	done
