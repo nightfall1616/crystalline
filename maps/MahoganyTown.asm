@@ -237,7 +237,7 @@ MahoganyTownRagecandybarSignText:
 MahoganyGymSignText:
 	text "MAHOGANY TOWN"
 	line "#MON GYM"
-	cont "LEADER: PRYCE"
+	cont "LEADER: Mortis"
 
 	para "The Teacher of"
 	line "Winter's Harshness"

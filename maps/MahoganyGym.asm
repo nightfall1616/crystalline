@@ -148,48 +148,42 @@ MahoganyGymStatue:
 	jumpstd GymStatue2Script
 
 PryceText_Intro:
-	text "#MON have many"
-	line "experiences in"
+	text "Winter is a poem"
+	line "the world recites"
+	cont "each year."
 
-	para "their lives, just "
-	line "like we do. "
+	para "I am MORTIS. I"
+	line "hold an office"
+	cont "older than most"
+	cont "countries."
 
-	para "I, too, have seen"
-	line "and suffered much"
-	cont "in my life."
+	para "It no longer"
+	line "worships. It only"
+	cont "writes."
 
-	para "Since I am your"
-	line "elder, let me show"
-	cont "you what I mean."
+	para "So hear me:"
 
-	para "I have been with"
-	line "#MON since"
+	para "Frost on the pine,"
+	line "breath on the air,"
 
-	para "before you were"
-	line "born."
+	para "the cold asks you"
+	line "what you can bear."
 
-	para "I do not lose"
-	line "easily."
-
-	para "I, PRYCE--the"
-	line "winter trainer--"
-
-	para "shall demonstrate"
-	line "my power!"
+	para "Answer it, young"
+	line "one. In battle."
 	done
 
 PryceText_Impressed:
-	text "Ah, I am impressed"
-	line "by your prowess."
+	text "Ah. You answered"
+	line "the cold."
 
-	para "With your strong"
-	line "will, I know you"
+	para "Not with fire, but"
+	line "with will."
 
-	para "will overcome all"
-	line "life's obstacles."
+	para "That is a verse I"
+	line "will remember."
 
-	para "You are worthy of"
-	line "this BADGE!"
+	para "Take this BADGE."
 	done
 
 Text_ReceivedGlacierBadge:
@@ -198,116 +192,117 @@ Text_ReceivedGlacierBadge:
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "That BADGE will"
-	line "raise the SPECIAL"
-	cont "stats of #MON."
+	text "That BADGE raises"
+	line "your #MON's"
+	cont "SPECIAL stats."
 
-	para "It also lets your"
-	line "#MON use WHIRL-"
-	cont "POOL to get across"
-	cont "real whirlpools."
+	para "Your #MON can"
+	line "use WHIRLPOOL"
+	cont "outside battle."
 
-	para "And this… This is"
-	line "a gift from me!"
+	para "And this… a gift"
+	line "from an old poet."
 	done
 
 PryceText_IcyWindSpeech:
-	text "That TM contains"
-	line "ICY WIND."
+	text "ICY WIND. It"
+	line "harms, and slows"
+	cont "the foe."
 
-	para "It inflicts damage"
-	line "and lowers speed."
-
-	para "It demonstrates"
-	line "the harshness of"
-	cont "winter."
+	para "Every winter is a"
+	line "lesson in"
+	cont "patience."
 	done
 
 PryceText_CherishYourPokemon:
-	text "When the ice and"
-	line "snow melt, spring"
+	text "Ice melts. Snow"
+	line "gives way. Spring"
 	cont "arrives."
 
-	para "You and your #-"
-	line "MON will be to-"
+	para "Write that down."
+	line "It is the only"
+	cont "poem that is"
+	cont "always true."
 
-	para "gether for many"
-	line "years to come."
-
-	para "Cherish your time"
-	line "together!"
+	para "Cherish your"
+	line "#MON."
 	done
 
 BoarderRonaldSeenText:
-	text "I'll freeze your"
-	line "#MON, so you"
-	cont "can't do a thing!"
+	text "MORTIS wrote a"
+	line "poem about my"
+	cont "freeze attacks!"
+
+	para "It's one line."
 	done
 
 BoarderRonaldBeatenText:
-	text "Darn. I couldn't"
-	line "do a thing."
+	text "Darn. Two lines"
+	line "now. Both sad."
 	done
 
 BoarderRonaldAfterBattleText:
-	text "I think there's a"
-	line "move a #MON"
+	text "There's a move a"
+	line "#MON can use"
+	cont "while frozen."
 
-	para "can use while it's"
-	line "frozen."
+	para "MORTIS called it"
+	line "defiance."
 	done
 
 BoarderBradSeenText:
-	text "This GYM has a"
-	line "slippery floor."
+	text "This floor is"
+	line "slippery."
 
-	para "It's fun, isn't"
-	line "it?"
-
-	para "But hey--we're"
-	line "not playing games"
-	cont "here!"
+	para "MORTIS calls it"
+	line "a metaphor. I"
+	cont "call it fun!"
 	done
 
 BoarderBradBeatenText:
-	text "Do you see how"
-	line "serious we are?"
+	text "Okay. It's a"
+	line "metaphor."
 	done
 
 BoarderBradAfterBattleText:
-	text "This GYM is great."
-	line "I love boarding"
-	cont "with my #MON!"
+	text "I asked MORTIS"
+	line "what the metaphor"
+	cont "was for."
+
+	para "He said life. He"
+	line "always says life."
 	done
 
 BoarderDouglasSeenText:
-	text "I know PRYCE's"
+	text "I know MORTIS's"
 	line "secret."
 	done
 
 BoarderDouglasBeatenText:
 	text "OK. I'll tell you"
-	line "PRYCE's secret."
+	line "MORTIS's secret."
 	done
 
 BoarderDouglasAfterBattleText:
-	text "The secret behind"
-	line "PRYCE's power…"
+	text "The secret of"
+	line "MORTIS's power…"
 
-	para "He meditates under"
-	line "a waterfall daily"
+	para "He rewrites every"
+	line "poem until it's"
+	cont "perfect."
 
-	para "to strengthen his"
-	line "mind and body."
+	para "Then he burns it."
+	line "Then he writes it"
+	cont "again."
 	done
 
 SkierRoxanneSeenText:
-	text "To get to PRYCE,"
-	line "our GYM LEADER,"
-
-	para "you need to think"
-	line "before you skate."
+	text "To reach MORTIS,"
+	line "think before you"
+	cont "skate. Like a"
+	cont "poem. Plan it!"
 	done
+
 
 SkierRoxanneBeatenText:
 	text "I wouldn't lose to"
@@ -339,36 +334,34 @@ SkierClarissaAfterBattleText:
 	done
 
 MahoganyGymGuideText:
-	text "PRYCE is a veteran"
-	line "who has trained"
+	text "MORTIS is a poet,"
+	line "and a future"
+	cont "POPE, they say."
 
-	para "#MON for some"
-	line "50 years."
+	para "The office isn't"
+	line "religious now. It"
+	cont "just writes."
 
-	para "He's said to be"
-	line "good at freezing"
+	para "He freezes foes"
+	line "with ice-types."
 
-	para "opponents with"
-	line "ice-type moves."
-
-	para "That means you"
-	line "should melt him"
-
-	para "with your burning"
-	line "ambition!"
+	para "Melt him with"
+	line "your burning"
+	cont "ambition!"
 	done
 
 MahoganyGymGuideWinText:
-	text "PRYCE is some-"
+	text "MORTIS is some-"
 	line "thing, but you're"
 	cont "something else!"
 
-	para "That was a hot"
-	line "battle that"
-
-	para "bridged the gen-"
-	line "eration gap!"
+	para "He'll write a poem"
+	line "about you. Brace"
+	cont "yourself."
 	done
+
+
+
 
 MahoganyGym_MapEvents:
 	db 0, 0 ; filler
