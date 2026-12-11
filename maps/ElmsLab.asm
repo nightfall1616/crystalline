@@ -723,7 +723,8 @@ AfterChikoritaMovement:
 	turn_head UP
 	step_end
 
-text "<PLAYER>! You're"
+ElmText_Intro:
+	text "<PLAYER>! You're"
 	line "awake. Finally."
 
 	para "You slept on"
