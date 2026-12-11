@@ -759,117 +759,108 @@ ElmText_Refused:
 	done
 
 ElmText_ResearchAmbitions:
-	text "When I announce my"
-	line "findings, I'm sure"
+	text "I study #MON"
+	line "evolution. Mostly"
+	cont "as a math problem."
 
-	para "we'll delve a bit"
-	line "deeper into the"
+	para "Inputs: levels,"
+	line "stones, trades."
+	cont "Output: a bigger"
+	cont "#MON."
 
-	para "many mysteries of"
-	line "#MON."
-
-	para "You can count on"
-	line "it!"
+	para "...Oh. My PC"
+	line "just beeped."
 	done
 
 ElmText_GotAnEmail:
-	text "Oh, hey! I got an"
-	line "e-mail!"
+	text "An e-mail. From"
+	line "MR.#MON."
 
-	para "<……><……><……>"
-	line "Hm… Uh-huh…"
+	para "He found an egg"
+	line "and wants me to"
+	cont "look at it."
 
-	para "Okay…"
+	para "I'm grading 40"
+	line "quizzes. I can't"
+	cont "go."
 	done
 
 ElmText_MissionFromMrPokemon:
-	text "Hey, listen."
+	text "<PLAY_G>, would"
+	line "you go for me?"
 
-	para "I have an acquain-"
-	line "tance called MR."
-	cont "#MON."
-
-	para "He keeps finding"
-	line "weird things and"
-
-	para "raving about his"
-	line "discoveries."
-
-	para "Anyway, I just got"
-	line "an e-mail from him"
-
-	para "saying that this"
-	line "time it's real."
-
-	para "It is intriguing,"
-	line "but we're busy"
-
-	para "with our #MON"
-	line "research…"
-
-	para "Wait!"
-
-	para "I know!"
-
-	para "<PLAY_G>, can you"
-	line "go in our place?"
+	para "His house is past"
+	line "CHERRYGROVE CITY."
+	cont "Straight line."
+	cont "Easy geometry."
 	done
-
 ElmText_ChooseAPokemon:
-	text "I want you to"
-	line "raise one of the"
+	text "Take a #MON for"
+	line "the road. Pick"
+	cont "one of these"
+	cont "three."
 
-	para "#MON contained"
-	line "in these BALLS."
-
-	para "You'll be that"
-	line "#MON's first"
-	cont "partner, <PLAY_G>!"
-
-	para "Go on. Pick one!"
+	para "Choose carefully."
+	line "There's no curve."
 	done
 
 ElmText_LetYourMonBattleIt:
 	text "If a wild #MON"
-	line "appears, let your"
-	cont "#MON battle it!"
+	line "shows up, let"
+	cont "yours battle it."
+
+	para "Experience is"
+	line "just repetition"
+	cont "with a score."
 	done
 
 LabWhereGoingText:
-	text "Babcock: Wait! Where"
-	line "are you going?"
+	text "Wait! Where are"
+	line "you going?"
+
+	para "You haven't"
+	line "picked one yet."
 	done
 
 TakeCyndaquilText:
-	text "Babcock: You'll take"
-	line "CYNDAQUIL, the"
-	cont "fire #MON?"
+	text "CYNDAQUIL. The"
+	line "fire one."
+
+	para "Burns hot. Stays"
+	line "warm in a tree."
+
+	para "Take it?"
 	done
 
 TakeTotodileText:
-	text "Babcock: Do you want"
-	line "TOTODILE, the"
-	cont "water #MON?"
+	text "TOTODILE. The"
+	line "water one."
+
+	para "It bites. Hard."
+	line "I have the scars."
+
+	para "Take it?"
 	done
 
 TakeChikoritaText:
-	text "Babcock: So, you like"
-	line "CHIKORITA, the"
-	cont "grass #MON?"
+	text "CHIKORITA. The"
+	line "grass one."
+
+	para "Calm, steady,"
+	line "underrated."
+
+	para "Take it?"
 	done
 
 DidntChooseStarterText:
-	text "Babcock: Think it over"
-	line "carefully."
-
-	para "Your partner is"
-	line "important."
+	text "Take your time."
+	line "Measure twice."
 	done
 
 ChoseStarterText:
-	text "Babcock: I think"
-	line "that's a great"
-	cont "#MON too!"
+	text "Good choice."
+	line "Statistically"
+	cont "speaking."
 	done
 
 ReceivedStarterText:
@@ -880,39 +871,31 @@ ReceivedStarterText:
 	done
 
 ElmDirectionsText1:
-	text "MR.#MON lives a"
-	line "little bit beyond"
+	text "MR.#MON lives"
+	line "past CHERRYGROVE."
 
-	para "CHERRYGROVE, the"
-	line "next city over."
-
-	para "It's almost a"
-	line "direct route"
-
-	para "there, so you"
-	line "can't miss it."
-
-	para "But just in case,"
-	line "here's my phone"
-
-	para "number. Call me if"
-	line "anything comes up!"
+	para "Follow ROUTE 29,"
+	line "then go north."
 	done
 
 ElmDirectionsText2:
-	text "If your #MON is"
-	line "hurt, you should"
+	text "If your #MON"
+	line "get hurt, heal"
+	cont "them here."
 
-	para "heal it with this"
-	line "machine."
-
-	para "Feel free to use"
-	line "it anytime."
+	para "This machine is"
+	line "free. Unlike my"
+	cont "tutoring."
 	done
 
 ElmDirectionsText3:
-	text "<PLAY_G>, I'm"
-	line "counting on you!"
+	text "<PLAY_G>, call"
+	line "me if anything"
+	cont "comes up."
+
+	para "I'll answer. I'm"
+	line "always awake."
+	cont "Unlike you."
 	done
 
 GotElmsNumberText:
@@ -921,13 +904,12 @@ GotElmsNumberText:
 	done
 
 ElmDescribesMrPokemonText:
-	text "MR.#MON goes"
-	line "everywhere and"
-	cont "finds rarities."
+	text "MR.#MON finds"
+	line "strange things."
 
-	para "Too bad they're"
-	line "just rare and"
-	cont "not very useful…"
+	para "Usually it's"
+	line "junk. Sometimes"
+	cont "it's history."
 	done
 
 ElmPokeBallText:
@@ -947,76 +929,65 @@ ElmsLabHealingMachineText2:
 	done
 
 ElmAfterTheftText1:
-	text "Babcock: <PLAY_G>, this"
-	line "is terrible…"
+	text "<PLAY_G>! Bad"
+	line "news."
 
-	para "Oh, yes, what was"
-	line "MR.#MON's big"
-	cont "discovery?"
+	para "Someone stole a"
+	line "#MON from my"
+	cont "lab. While I was"
+	cont "grading."
 	done
 
 ElmAfterTheftText2:
-	text "<PLAYER> handed"
-	line "the MYSTERY EGG to"
-	cont "Mr.Babcock."
+	text "...Is that the"
+	line "egg?"
+
+	para "Let me see it."
 	done
 
 ElmAfterTheftText3:
-	text "Babcock: This?"
+	text "Unusual. It's"
+	line "warm, but it"
+	cont "isn't moving."
+
+	para "A variable with"
+	line "no known value."
+	cont "Fascinating."
 	done
 
 ElmAfterTheftText4:
-	text "But… Is it a"
-	line "#MON EGG?"
+	text "What? PROF.OAK"
+	line "gave you a"
+	cont "#DEX?"
 
-	para "If it is, it is a"
-	line "great discovery!"
+	para "He doesn't give"
+	line "those to just"
+	cont "anyone."
+
+	para "He must have seen"
+	line "something in you."
 	done
 
 ElmAfterTheftText5:
-	text "Babcock: What?!?"
+	text "Then go, <PLAY_G>."
+	line "Collect GYM"
+	cont "BADGES."
 
-	para "PROF.OAK gave you"
-	line "a #DEX?"
-
-	para "<PLAY_G>, is that"
-	line "true? Th-that's"
-	cont "incredible!"
-
-	para "He is superb at"
-	line "seeing the poten-"
-	cont "tial of people as"
-	cont "trainers."
-
-	para "Wow, <PLAY_G>. You"
-	line "may have what it"
-
-	para "takes to become"
-	line "the CHAMPION."
-
-	para "You seem to be"
-	line "getting on great"
-	cont "with #MON too."
-
-	para "You should take"
-	line "the #MON GYM"
-	cont "challenge."
-
-	para "The closest GYM"
-	line "would be the one"
-	cont "in VIOLET CITY."
+	para "VIOLET CITY is"
+	line "first. Then keep"
+	cont "going. Show your"
+	cont "work."
 	done
 
 ElmAfterTheftText6:
-	text "…<PLAY_G>. The"
-	line "road to the"
+	text "Oh, and one more"
+	line "thing."
 
-	para "championship will"
-	line "be a long one."
+	para "If you ever see"
+	line "a sleeping kid"
+	cont "on ROUTE 22..."
 
-	para "Before you leave,"
-	line "make sure that you"
-	cont "talk to your mom."
+	para "...Never mind."
 	done
 
 ElmStudyingEggText:
