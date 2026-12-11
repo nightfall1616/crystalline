@@ -257,7 +257,7 @@ CianwoodCityPokefanMText:
 	done
 
 CianwoodCityLassText:
-	text "CHUCK, the GYM"
+	text "CHOI, the GYM"
 	line "LEADER, spars with"
 
 	para "his fighting #-"
@@ -347,7 +347,7 @@ CianwoodGymSignText:
 	text "CIANWOOD CITY"
 	line "#MON GYM"
 
-	para "LEADER: CHUCK"
+	para "LEADER: CHOI"
 
 	para "His Roaring Fists"
 	line "Do the Talking"

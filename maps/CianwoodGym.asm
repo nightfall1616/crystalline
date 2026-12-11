@@ -148,49 +148,46 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "WAHAHAH!"
+	text "(The GRANDMASTER"
+	line "stands perfectly"
+	cont "still.)"
 
-	para "So you've come"
-	line "this far!"
+	para "(He looks at you"
+	line "for a long time.)"
 
-	para "Let me tell you,"
-	line "I'm tough!"
-
-	para "My #MON will"
-	line "crush stones and"
-	cont "shatter bones!"
-
-	para "Watch this!"
+	para "(Then he bows."
+	line "You bow back.)"
 	done
 
 ChuckIntroText2:
-	text "CHUCK: Urggh!"
-	line "…"
+	text "(He turns to the"
+	line "boulder beside"
+	cont "him.)"
 
-	para "Oooarrgh!"
+	para "(He breathes in"
+	line "once.)"
 	done
 
 ChuckIntroText3:
-	text "There! Scared now,"
-	line "are you?"
+	text "(The boulder is"
+	line "gone. One kick.)"
 
-	para "What?"
-	line "It has nothing to"
+	para "(He did not raise"
+	line "his voice. He did"
+	cont "not need to.)"
 
-	para "do with #MON?"
-	line "That's true!"
-
-	para "Come on. We shall"
-	line "do battle!"
+	para "(He bows again,"
+	line "and steps into"
+	cont "his stance.)"
 	done
 
 ChuckLossText:
-	text "Wha? Huh?"
-	line "I lost?"
+	text "(The GRANDMASTER"
+	line "nods once.)"
 
-	para "How about that!"
-	line "You're worthy of"
-	cont "STORMBADGE!"
+	para "(It is the"
+	line "proudest you have"
+	cont "ever felt.)"
 	done
 
 GetStormBadgeText:
@@ -199,83 +196,96 @@ GetStormBadgeText:
 	done
 
 ChuckExplainBadgeText:
-	text "STORMBADGE makes"
-	line "all #MON up to"
+	text "(He hands you a"
+	line "folded scroll.)"
 
-	para "L70 obey, even"
-	line "traded ones."
+	para "STORMBADGE: all"
+	line "#MON up to L70"
+	cont "will obey you."
 
-	para "It also lets your"
-	line "#MON use FLY"
+	para "#MON may use"
+	line "FLY outside of"
+	cont "battle."
 
-	para "when you're not in"
-	line "a battle."
-
-	para "Here, take this"
-	line "too!"
+	para "(Beneath it, one"
+	line "more item.)"
 	done
 
 ChuckExplainTMText:
-	text "That is DYNAMIC-"
-	line "PUNCH."
+	text "(The scroll's"
+	line "last line reads:)"
 
-	para "It doesn't always"
-	line "hit, but when it"
+	para "DYNAMICPUNCH."
+	line "It may miss. When"
+	cont "it lands, the foe"
+	cont "is confused."
 
-	para "does, it causes"
-	line "confusion!"
+	para "Patience before"
+	line "power."
 	done
 
 ChuckAfterText:
-	text "WAHAHAH! I enjoyed"
-	line "battling you!"
+	text "(The GRANDMASTER"
+	line "is training.)"
 
-	para "But a loss is a"
-	line "loss!"
+	para "(He does not stop"
+	line "to look at you."
+	cont "He knows you're"
+	cont "there.)"
 
-	para "From now on, I'm"
-	line "going to train 24"
-	cont "hours a day!"
+	para "(He bows without"
+	line "breaking form.)"
 	done
 
 BlackbeltYoshiSeenText:
-	text "My #MON and I"
-	line "are bound togeth-"
-	cont "er by friendship."
+	text "Courtesy."
+	line "Integrity."
+	cont "Perseverance."
 
-	para "Our bond will"
-	line "never be broken!"
+	para "Self-control."
+	line "Indomitable"
+	cont "spirit."
+
+	para "The five tenets."
+	line "Prepare yourself!"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "This isn't real!"
+	text "My form broke!"
 	done
 
 BlackbeltYoshiAfterText:
-	text "You seem to have a"
-	line "strong bond with"
-	cont "your #MON too!"
+	text "The GRANDMASTER"
+	line "taught me those"
+	cont "tenets without"
+	cont "saying a word."
 	done
 
 BlackbeltLaoSeenText:
-	text "We martial artists"
-	line "fear nothing!"
+	text "Charyeot!"
+	line "Kyungrye!"
+
+	para "...That means"
+	line "attention, and"
+	cont "bow. Now fight!"
 	done
 
 BlackbeltLaoBeatenText:
-	text "That's shocking!"
+	text "I bowed too early!"
 	done
 
 BlackbeltLaoAfterText:
 	text "Fighting #MON"
-	line "are afraid of psy-"
-	cont "chics…"
+	line "fear psychics."
+
+	para "The GRANDMASTER"
+	line "fears nothing."
 	done
 
 BlackbeltNobSeenText:
 	text "Words are useless."
-	line "Let your fists do"
-	cont "the talking!"
+	line "The GRANDMASTER"
+	cont "taught me that."
 	done
 
 BlackbeltNobBeatenText:
@@ -283,14 +293,20 @@ BlackbeltNobBeatenText:
 	done
 
 BlackbeltNobAfterText:
-	text "I lost! "
-	line "I'm speechless!"
+	text "…"
+
+	para "(He bows. He"
+	line "seems to have"
+	cont "learned well.)"
 	done
 
 BlackbeltLungSeenText:
-	text "My raging fists"
-	line "will shatter your"
-	cont "#MON!"
+	text "The GRANDMASTER"
+	line "came back from"
+	cont "beyond, they say."
+
+	para "I believe it!"
+	line "Fight me!"
 	done
 
 BlackbeltLungBeatenText:
@@ -298,9 +314,9 @@ BlackbeltLungBeatenText:
 	done
 
 BlackbeltLungAfterText:
-	text "My #MON lost…"
-	line "My… my pride is"
-	cont "shattered…"
+	text "He's just that"
+	line "good. That's the"
+	cont "only explanation."
 	done
 
 CianwoodGym_MapEvents:
