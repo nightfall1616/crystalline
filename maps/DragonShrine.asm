@@ -395,23 +395,17 @@ DragonShrineElderGreetingText:
 	text "Hm… Good to see"
 	line "you here."
 
-	para "No need to explain"
-	line "why you came."
+	para "Faust sent you,"
+	line "didn't she?"
 
-	para "Faust sent you"
-	line "here, didn't she?"
+	para "She says she"
+	line "already knows how"
+	cont "this test ends."
 
-	para "That girl is a"
-	line "handful…"
+	para "She does not."
 
-	para "I am sorry, but I"
-	line "must test you."
-
-	para "Not to worry, you"
-	line "are to answer only"
-	cont "a few questions."
-
-	para "Ready?"
+	para "A few questions."
+	line "Ready?"
 	done
 
 DragonShrineQuestion1Text:
@@ -445,34 +439,32 @@ DragonShrineQuestion5Text:
 	done
 
 DragonShrinePassedTestText:
+DragonShrinePassedTestText:
 	text "Hm… I see…"
 
 	para "You care deeply"
 	line "for #MON."
 
-	para "Very commendable."
+	para "No prediction can"
+	line "measure that."
 
-	para "That conviction is"
-	line "what is important!"
+	para "<PLAYER>, keep"
+	line "that belief."
 
-	para "<PLAYER>, don't"
-	line "lose that belief."
-
-	para "It will see you"
-	line "through at the"
+	para "It will carry you"
+	line "through the"
 	cont "#MON LEAGUE."
 	done
 
 DragonShrineMustIInformLanceText:
 	text "Faust!"
 
-	para "This child is"
-	line "impeccable, in"
-	cont "skill and spirit!"
+	para "Your predictions"
+	line "do not outrank"
+	cont "the truth."
 
-	para "Admit defeat and"
-	line "confer the RISING-"
-	cont "BADGE!"
+	para "Confer the RISING-"
+	line "BADGE. Now."
 
 	para "…Or must I inform"
 	line "LANCE of this?"
@@ -481,11 +473,12 @@ DragonShrineMustIInformLanceText:
 DragonShrineElderScoldsClairText:
 	text "Faust…"
 
-	para "Reflect upon what"
-	line "it is that you"
+	para "Knowing a thing"
+	line "is not the same"
+	cont "as understanding"
+	cont "it."
 
-	para "lack and this"
-	line "child has."
+	para "Reflect on that."
 	done
 
 DragonShrineComeAgainText:
@@ -533,26 +526,28 @@ DragonShrineSymbolicDragonText:
 	done
 
 DragonShrineClairsGrandfatherText:
-	text "Faust appears to"
-	line "have learned an"
+	text "Faust seems to"
+	line "have learned"
+	cont "something from"
+	cont "you."
 
-	para "invaluable lesson"
-	line "from you."
-
-	para "I thank you as her"
-	line "grandfather."
+	para "She will not say"
+	line "so. I will. Thank"
+	cont "you."
 	done
 
 DragonShrineRivalIsInTrainingText:
-	text "A boy close to"
-	line "your age is in"
-	cont "training here."
+	text "A boy your age"
+	line "trains here now."
 
-	para "He is much like"
+	para "He reminds me of"
 	line "Faust when she was"
+	cont "younger."
 
-	para "younger. It is a"
-	line "little worrisome…"
+	para "Certain of"
+	line "everything. It is"
+	cont "a little"
+	cont "worrisome…"
 	done
 
 DragonShrineWrongAnswerText1:
@@ -594,38 +589,41 @@ DragonShrineElder3Text:
 	done
 
 DragonShrineClairYouPassedText:
-	text "So how did it go?"
+	text "Faust predicts"
+	line "that you failed."
 
-	para "I guess there's no"
-	line "point in asking."
-
-	para "You did fail?"
+	para "Faust will not"
+	line "even ask."
 
 	para "<……><……><……><……><……><……>"
 
-	para "…What? You passed?"
+	para "…You PASSED?"
 	done
 
 DragonShrineClairThatCantBeText:
-	text "That can't be!"
+	text "That contradicts"
+	line "Faust's model!"
 	done
 
 DragonShrineClairYoureLyingText:
 	text "You're lying!"
 
-	para "Even I haven't"
+	para "Faust has never"
 	line "been approved!"
 	done
 
 DragonShrineIUnderstandText:
-	text "I-I understand…"
+	text "F-Faust understands…"
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "Here, this is the"
-	line "RISINGBADGE…"
+	text "Here. The RISING-"
+	line "BADGE."
 
-	para "Hurry up! Take it!"
+	para "Faust predicted"
+	line "this. Faust did."
+
+	para "…Take it!"
 	done
 
 DragonShrinePlayerReceivedRisingBadgeText:
@@ -634,21 +632,17 @@ DragonShrinePlayerReceivedRisingBadgeText:
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "RISINGBADGE will"
-	line "enable your"
+	text "The RISINGBADGE"
+	line "lets your #MON"
+	cont "climb waterfalls."
 
-	para "#MON to use the"
-	line "move for climbing"
-	cont "waterfalls."
+	para "And every #MON"
+	line "will obey you,"
+	cont "without question."
 
-	para "Also, all #MON"
-	line "will recognize you"
-
-	para "as a trainer and"
-	line "obey your every"
-
-	para "command without"
-	line "question."
+	para "Faust obeys no"
+	line "one. Faust wants"
+	cont "that noted."
 	done
 
 DragonShrineSpeechlessText:
