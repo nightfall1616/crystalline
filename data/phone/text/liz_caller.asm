@@ -202,7 +202,7 @@ LizWhitneyGossipText:
 	text "Listen, listen!"
 
 	para "GOLDENROD GYM's"
-	line "WHITNEY began"
+	line "... began"
 
 	para "battling only a"
 	line "little while ago!"

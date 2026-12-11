@@ -433,7 +433,7 @@ GoldenrodDeptStoreSignText:
 GoldenrodGymSignText:
 	text "GOLDENROD CITY"
 	line "#MON GYM"
-	cont "LEADER: WHITNEY"
+	cont "LEADER: ..."
 
 	para "The Incredibly"
 	line "Pretty Girl!"

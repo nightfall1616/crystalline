@@ -183,49 +183,46 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "Hi! I'm WHITNEY!"
+	text "..."
 
-	para "Everyone was into"
-	line "#MON, so I got"
-	cont "into it too!"
+	para "(The cat stares"
+	line "at you. It does"
+	cont "not blink.)"
 
-	para "#MON are"
-	line "super-cute!"
+	para "..."
 
-	para "You want to bat-"
-	line "tle? I'm warning"
-	cont "you--I'm good!"
+	para "(It hops down"
+	line "from its cushion."
+	cont "That's a yes.)"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "Sob…"
+	text "..."
 
-	para "…Waaaaaaah!"
-	line "You're mean!"
+	para "(The cat's ears"
+	line "flatten. Its eyes"
+	cont "get very wide.)"
 
-	para "You shouldn't be"
-	line "so serious! You…"
-	cont "you child, you!"
+	para "......"
 	done
 
 WhitneyYouMeanieText:
-	text "Waaaaah!"
+	text "(The cat is"
+	line "crying. Silently.)"
 
-	para "Waaaaah!"
-
-	para "…Snivel, hic…"
-	line "…You meanie!"
+	para "(It is the most"
+	line "upsetting thing"
+	cont "you have seen.)"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "…Sniff…"
+	text "(The cat sniffs.)"
 
-	para "What? What do you"
-	line "want? A BADGE?"
+	para "..."
 
-	para "Oh, right."
-	line "I forgot. Here's"
-	cont "PLAINBADGE."
+	para "(It nudges a"
+	line "BADGE toward you"
+	cont "with one paw.)"
 	done
 
 PlayerReceivedPlainBadgeText:
@@ -234,65 +231,71 @@ PlayerReceivedPlainBadgeText:
 	done
 
 WhitneyPlainBadgeText:
-	text "PLAINBADGE lets"
+	text "(Under the BADGE"
+	line "is a note in very"
+	cont "neat handwriting:)"
+
+	para "PLAINBADGE lets"
 	line "your #MON use"
 
 	para "STRENGTH outside"
 	line "of battle."
 
 	para "It also boosts"
-	line "your #MON's"
-	cont "SPEED."
+	line "#MON SPEED."
 
-	para "Oh, you can have"
-	line "this too!"
+	para "(The cat pushes"
+	line "something else"
+	cont "your way.)"
 	done
 
 WhitneyAttractText:
-	text "It's ATTRACT!"
-	line "It makes full use"
+	text "(It's ATTRACT."
+	line "The cat looks at"
+	cont "you, then at the"
+	cont "TM, then away.)"
 
-	para "of a #MON's"
-	line "charm."
-
-	para "Isn't it just per-"
-	line "fect for a cutie"
-	cont "like me?"
+	para "(You feel like"
+	line "you've been told"
+	cont "something.)"
 	done
 
 WhitneyGoodCryText:
-	text "Ah, that was a"
-	line "good cry!"
+	text "..."
 
-	para "Come for a visit"
-	line "again! Bye-bye!"
+	para "(The cat is back"
+	line "on its cushion."
+	cont "It purrs once.)"
+
+	para "(That means come"
+	line "back sometime.)"
 	done
 
 LassCarrieSeenText:
-	text "Don't let my"
-	line "#MON's cute"
+	text "Our leader is a"
+	line "cat. A quiet one."
 
-	para "looks fool you."
-	line "They can whip you!"
+	para "Don't let that"
+	line "fool you!"
 	done
 
 LassCarrieBeatenText:
-	text "Darn… I thought"
-	line "you were weak…"
+	text "Darn… The cat"
+	line "won't be happy."
 	done
 
 LassCarrieAfterBattleText:
-	text "Do my #MON"
-	line "think I'm cute?"
+	text "I think the cat"
+	line "likes me. It sat"
+	cont "on my bag once."
 	done
 
 LassBridgetSeenText:
-	text "I like cute #-"
-	line "MON better than"
-	cont "strong #MON."
+	text "Our leader never"
+	line "says a word. But"
+	cont "it's SO cute!"
 
-	para "But I have strong"
-	line "and cute #MON!"
+	para "And SO strong!"
 	done
 
 LassBridgetBeatenText:
@@ -301,33 +304,33 @@ LassBridgetBeatenText:
 
 LassBridgetAfterBattleText:
 	text "I'm trying to beat"
-	line "WHITNEY, but…"
-	cont "It's depressing."
+	line "..., but…"
+	cont "It just stares."
 
-	para "I'm okay! If I"
-	line "lose, I'll just"
-
-	para "try harder next"
-	line "time!"
+	para "I'm okay! I'll"
+	line "stare back harder"
+	cont "next time!"
 	done
 
 BridgetWhitneyCriesText:
 	text "Oh, no. You made"
-	line "WHITNEY cry."
+	line "... cry."
 
-	para "It's OK. She'll"
-	line "stop soon. She"
+	para "It's OK. It cries"
+	line "without a sound"
+	cont "when it loses."
 
-	para "always cries when"
-	line "she loses."
+	para "Give it a minute."
 	done
 
 BeautyVictoriaSeenText:
-	text "Oh, you are a cute"
-	line "little trainer! "
+	text "Oh, a challenger!"
+	line "The cat's been"
+	cont "waiting."
 
-	para "I like you, but I"
-	line "won't hold back!"
+	para "Well, it's been"
+	line "napping. Same"
+	cont "thing."
 	done
 
 BeautyVictoriaBeatenText:
@@ -336,15 +339,15 @@ BeautyVictoriaBeatenText:
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "Wow, you must be"
-	line "good to beat me!"
-	cont "Keep it up!"
+	text "If the cat blinks"
+	line "at you slowly,"
+	cont "that's respect."
 	done
 
 BeautySamanthaSeenText:
 	text "Give it your best"
-	line "shot, or I'll take"
-	cont "you down!"
+	line "shot! The cat is"
+	cont "watching!"
 	done
 
 BeautySamanthaBeatenText:
@@ -353,28 +356,38 @@ BeautySamanthaBeatenText:
 	done
 
 BeautySamanthaAfterBattleText:
-	text "I taught MEOWTH"
-	line "moves for taking"
-	cont "on any type…"
+	text "My MEOWTH and the"
+	line "boss get along."
+
+	para "They don't talk"
+	line "either."
 	done
 
 GoldenrodGymGuideText:
 	text "Yo! CHAMP in"
 	line "making!"
 
-	para "This GYM is home"
-	line "to normal-type"
-	cont "#MON trainers."
+	para "The leader here"
+	line "doesn't talk. At"
+	cont "all. Ever."
 
-	para "I recommend you"
-	line "use fighting-type"
-	cont "#MON."
+	para "Its #MON are"
+	line "normal-type, so"
+	cont "bring fighting-"
+	cont "type #MON."
+
+	para "And watch out for"
+	line "MILTANK's ROLLOUT."
 	done
 
 GoldenrodGymGuideWinText:
-	text "You won? Great! I"
-	line "was busy admiring"
-	cont "the ladies here."
+	text "You won? Great!"
+
+	para "I was busy trying"
+	line "to get the cat to"
+	cont "say anything."
+
+	para "No luck."
 	done
 
 GoldenrodGym_MapEvents:
