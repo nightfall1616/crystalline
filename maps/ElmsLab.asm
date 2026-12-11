@@ -723,55 +723,38 @@ AfterChikoritaMovement:
 	turn_head UP
 	step_end
 
-ElmText_Intro:
-	text "Babcock: <PLAY_G>!"
-	line "There you are!"
+text "<PLAYER>! You're"
+	line "awake. Finally."
 
-	para "I needed to ask"
-	line "you a favor."
+	para "You slept on"
+	line "ROUTE 22 for"
+	cont "1,095 days."
 
-	para "I'm conducting new"
-	line "#MON research"
+	para "I counted. Show"
+	line "your work next"
+	cont "time."
 
-	para "right now. I was"
-	line "wondering if you"
+	para "I'm MR.BABCOCK."
+	line "I teach math. I"
+	cont "also research"
+	cont "#MON, somehow."
 
-	para "could help me with"
-	line "it, <PLAY_G>."
-
-	para "You see…"
-
-	para "I'm writing a"
-	line "paper that I want"
-
-	para "to present at a"
-	line "conference."
-
-	para "But there are some"
-	line "things I don't"
-
-	para "quite understand"
-	line "yet."
-
-	para "So!"
-
-	para "I'd like you to"
-	line "raise a #MON"
-
-	para "that I recently"
-	line "caught."
+	para "I need a favor."
+	line "Will you help me"
+	cont "with a problem?"
 	done
 
 ElmText_Accepted:
-	text "Thanks, <PLAY_G>!"
-
-	para "You're a great"
-	line "help!"
+	text "Good. Problems"
+	line "are my favorite."
 	done
 
 ElmText_Refused:
-	text "But… Please, I"
-	line "need your help!"
+	text "That wasn't one"
+	line "of the options."
+
+	para "Let me ask the"
+	line "question again."
 	done
 
 ElmText_ResearchAmbitions:

@@ -111,39 +111,30 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "I'm Cat, the"
-	line "VIOLET #MON GYM"
-	cont "leader!"
+	text "So. You're the"
+	line "trainer who woke"
+	cont "up on Route 22."
 
-	para "People say you can"
-	line "clip flying-type"
+	para "I'm CAT. This is"
+	line "my gym. Yes, the"
+	cont "birds work for me."
 
-	para "#MON's wings"
-	line "with a jolt of"
-	cont "electricity…"
+	para "Do they like it?"
+	line "No. Do I care?"
+	cont "Also no."
 
-	para "I won't allow such"
-	line "insults to bird"
-	cont "#MON!"
-
-	para "I'll show you the"
-	line "real power of the"
-
-	para "magnificent bird"
-	line "#MON!"
+	para "Let's go. I've"
+	line "got a nap at"
+	cont "three."
 	done
 
 FalknerWinLossText:
-	text "…Darn! My dad's"
-	line "cherished bird"
-	cont "#MON…"
+	text "...Fine. FINE."
+	line "You win. I'm"
+	cont "not upset."
 
-	para "All right."
-	line "Take this."
-
-	para "It's the official"
-	line "#MON LEAGUE"
-	cont "ZEPHYRBADGE."
+	para "This is just my"
+	line "face."
 	done
 
 ReceivedZephyrBadgeText:
@@ -152,102 +143,70 @@ ReceivedZephyrBadgeText:
 	done
 
 FalknerZephyrBadgeText:
-	text "ZEPHYRBADGE"
-	line "raises the attack"
-	cont "power of #MON."
+	text "That's the ZEPHYR"
+	line "BADGE. Wear it"
+	cont "with pride. Or"
+	cont "don't. I'm a cat."
 
-	para "It also enables"
-	line "#MON to use"
-
-	para "FLASH, if they"
-	line "have it, anytime."
-
-	para "Here--take this"
-	line "too."
+	para "It lets you use"
+	line "FLASH outside of"
+	cont "battle, too."
 	done
 
 FalknerTMMudSlapText:
-	text "By using a TM, a"
-	line "#MON will"
+	text "Take this TM too."
+	line "MUD-SLAP. Throws"
+	cont "dirt in their"
+	cont "face."
 
-	para "instantly learn a"
-	line "new move."
-
-	para "Think before you"
-	line "act--a TM can be"
-	cont "used only once."
-
-	para "TM31 contains"
-	line "MUD-SLAP."
-
-	para "It reduces the"
-	line "enemy's accuracy"
-
-	para "while it causes"
-	line "damage."
-
-	para "In other words, it"
-	line "is both defensive"
-	cont "and offensive."
+	para "Very rude. Very"
+	line "effective. Very"
+	cont "cat."
 	done
 
 FalknerFightDoneText:
-	text "There are #MON"
-	line "GYMS in cities and"
-	cont "towns ahead."
-
-	para "You should test"
-	line "your skills at"
-	cont "these GYMS."
-
-	para "I'm going to train"
-	line "harder to become"
-
-	para "the greatest bird"
-	line "master!"
+	text "Go on. Leave."
+	line "The birds need"
+	cont "time to recover"
+	cont "from my pep talk."
 	done
 
 BirdKeeperRodSeenText:
-	text "The keyword is"
-	line "guts!"
-
-	para "Those here are"
-	line "training night and"
-
-	para "day to become bird"
-	line "#MON masters."
-
-	para "Come on!"
+	text "Our leader is a"
+	line "cat. Please help."
 	done
 
 BirdKeeperRodBeatenText:
-	text "Gaaah!"
+	text "He's going to"
+	line "blame me for"
+	cont "this."
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "Cat's skills"
-	line "are for real!"
-
-	para "Don't get cocky"
-	line "just because you"
-	cont "beat me!"
+	text "He sleeps on our"
+	line "perches. All of"
+	cont "them. At once."
 	done
 
 BirdKeeperAbeSeenText:
-	text "Let me see if you"
-	line "are good enough to"
-	cont "face Cat!"
+	text "The boss says"
+	line "birds are snacks."
+	cont "He's joking."
+
+	para "...He's joking,"
+	line "right?"
 	done
 
 BirdKeeperAbeBeatenText:
-	text "This can't be"
-	line "true!"
+	text "We just want a"
+	line "new manager."
 	done
 
 BirdKeeperAbeAfterBattleText:
-	text "This is pathetic,"
-	line "losing to some"
-	cont "rookie trainer…"
+	text "If you see a"
+	line "feather on the"
+	cont "floor, don't"
+	cont "ask."
 	done
 
 VioletGymGuideText:
