@@ -160,84 +160,87 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "JASMINE: … This"
-	line "#MON always"
+	text "Rynn: …Oh. Hi."
 
-	para "kept the sea lit"
-	line "at night."
+	para "This is AMPHY."
+	line "Its light keeps"
+	cont "the ships safe."
 
-	para "…But it suddenly"
-	line "got sick… It's"
-	cont "gasping for air…"
+	para "It got sick. It's"
+	line "breathing wrong."
 
-	para "…I understand"
-	line "that there is a"
+	para "There's a good"
+	line "PHARMACY in"
+	cont "CIANWOOD."
 
-	para "wonderful PHARMACY"
-	line "in CIANWOOD…"
-
-	para "But that's across"
-	line "the sea…"
-
-	para "And I can't leave"
-	line "AMPHY unattended…"
+	para "Across the sea."
+	line "And I don't leave"
+	cont "things I guard."
 	done
 
 JasmineGetSomeMedicineText:
-	text "…May I ask you to"
-	line "get some medicine"
-	cont "for me? Please?"
+	text "…Would you get"
+	line "the medicine for"
+	cont "me? Please?"
+
+	para "I'll owe you. I"
+	line "leave notes when"
+	cont "I owe people."
 	done
 
 JasmineCureAmphyText:
-	text "JASMINE: …Will"
-	line "that medicine cure"
-	cont "AMPHY?"
+	text "Rynn: …Is that"
+	line "the medicine?"
+	cont "Will it work?"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER> handed the"
 	line "SECRETPOTION to"
-	cont "JASMINE."
+	cont "Rynn."
 	done
 
 JasmineDontBeOffendedText:
-	text "JASMINE: …Um,"
-	line "please don't be"
-	cont "offended…"
+	text "Rynn: …Don't be"
+	line "offended."
 
-	para "…AMPHY will not"
-	line "take anything from"
-	cont "anyone but me…"
+	para "AMPHY only takes"
+	line "things from me."
+	cont "It's very loyal."
+
+	para "I respect that."
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "JASMINE: …"
+	text "Rynn: …"
 
-	para "AMPHY, how are you"
-	line "feeling?"
+	para "AMPHY. How are"
+	line "you feeling?"
 	done
 
 JasmineThankYouText:
-	text "JASMINE: …Oh, I'm"
-	line "so relieved…"
+	text "Rynn: …Oh."
+	line "It's working."
 
-	para "This is just so"
-	line "wonderful…"
+	para "The light's back."
+	line "Good. Ships need"
+	cont "something steady."
 
-	para "Thank you so very,"
-	line "very much."
+	para "My work here's done."
 
-	para "…I will return to"
-	line "the GYM…"
+	para "I should go back"
+	line "to the GYM. Thank"
+	cont "you so very, very"
+	cont "much."
 	done
 
 JasmineISeeText:
-	text "JASMINE: …I see…"
+	text "Rynn: …I see."
+	line "Okay."
 	done
 
 JasmineAmphyHangOnText:
-	text "…AMPHY, hang on!"
+	text "…AMPHY. Hang on."
 	done
 
 AmphyPalPalooText:

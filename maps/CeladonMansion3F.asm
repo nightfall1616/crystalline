@@ -155,7 +155,7 @@ GameFreakCharacterDesignerText:
 	text "Aren't the TWINS"
 	line "adorable?"
 
-	para "JASMINE's pretty"
+	para "Rynn's pretty"
 	line "too."
 
 	para "Oh, I love them!"

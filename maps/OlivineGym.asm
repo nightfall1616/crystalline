@@ -93,42 +93,40 @@ OlivineGymStatue:
 	jumpstd GymStatue2Script
 
 Jasmine_SteelTypeIntro:
-	text "…Thank you for"
-	line "your help at the"
-	cont "LIGHTHOUSE…"
+	text "…Thanks again for"
+	line "the LIGHTHOUSE."
 
-	para "But this is dif-"
-	line "ferent. Please"
+	para "AMPHY's fine. The"
+	line "ships are fine."
+	cont "I checked twice."
 
-	para "allow me to intro-"
-	line "duce myself."
+	para "But this is the"
+	line "GYM. Different"
+	cont "rules."
 
-	para "I am JASMINE, a"
-	line "GYM LEADER. I use"
-	cont "the steel-type."
+	para "I'm Rynn. I use"
+	line "steel-types."
 
-	para "…Do you know about"
-	line "the steel-type?"
+	para "Steel is hard to"
+	line "read. Nothing"
+	cont "gets through it."
 
-	para "It's a type that"
-	line "was only recently"
-	cont "discovered."
+	para "I like that about"
+	line "it."
 
-	para "…Um… May I begin?"
+	para "…May I begin?"
 	done
 
 Jasmine_BetterTrainer:
-	text "…You are a better"
-	line "trainer than me,"
+	text "…Oh. You got"
+	line "through."
 
-	para "in both skill and"
-	line "kindness."
+	para "Not many things"
+	line "do."
 
-	para "In accordance with"
-	line "LEAGUE rules, I"
-
-	para "confer upon you"
-	line "this BADGE."
+	para "LEAGUE rules say"
+	line "this BADGE is"
+	cont "yours now."
 	done
 
 Text_ReceivedMineralBadge:
@@ -151,48 +149,58 @@ Text_ReceivedTM09: ; unreferenced
 	done
 
 Jasmine_IronTailSpeech:
-	text "…You could use"
-	line "that TM to teach"
-	cont "IRON TAIL."
+	text "That TM teaches"
+	line "IRON TAIL."
+
+	para "A hard hit with a"
+	line "soft name. Like a"
+	cont "lot of things."
 	done
 
 Jasmine_GoodLuck:
 	text "Um… I don't know"
 	line "how to say this,"
 	cont "but good luck…"
+
+	para "If you find a"
+	line "note somewhere,"
+	cont "read it."
+
+	para "…Hypothetically."
 	done
 
-OlivineGymGuideText:
-	text "JASMINE uses the"
-	line "newly discovered"
-	cont "steel-type."
 
-	para "I don't know very"
-	line "much about it."
+OlivineGymGuideText:
+	text "Rynn uses the"
+	line "steel-type."
+
+	para "I asked her about"
+	line "it once. She said"
+	cont "'Yes,' and left."
+
+	para "I still don't"
+	line "know much."
 	done
 
 OlivineGymGuideWinText:
 	text "That was awesome."
 
-	para "The steel-type,"
-	line "huh?"
-
-	para "That was a close"
-	line "encounter of an"
-	cont "unknown kind!"
+	para "I couldn't read"
+	line "her at all. Could"
+	cont "you?"
 	done
 
 OlivineGymGuidePreText:
-	text "JASMINE, the GYM"
+	text "Rynn, the GYM"
 	line "LEADER, is at the"
 	cont "LIGHTHOUSE."
 
-	para "She's been tending"
-	line "to a sick #MON."
+	para "She's tending to"
+	line "a sick #MON."
 
-	para "A strong trainer"
-	line "has to be compas-"
-	cont "sionate."
+	para "She won't leave"
+	line "it alone. Not for"
+	cont "anything."
 	done
 
 OlivineGym_MapEvents:

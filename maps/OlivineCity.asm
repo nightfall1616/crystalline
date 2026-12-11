@@ -264,7 +264,7 @@ OlivineCityPortSignText:
 OlivineGymSignText:
 	text "OLIVINE CITY"
 	line "#MON GYM"
-	cont "LEADER: JASMINE"
+	cont "LEADER: Rynn"
 
 	para "The Steel-Clad"
 	line "Defense Girl"

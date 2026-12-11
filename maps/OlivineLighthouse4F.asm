@@ -30,7 +30,7 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "JASMINE must be"
+	text "Rynn must be"
 	line "worried sick about"
 	cont "the #MON here."
 
@@ -52,7 +52,7 @@ SailorKentAfterBattleText:
 	done
 
 LassConnie1SeenText:
-	text "JASMINE is this"
+	text "Rynn is this"
 	line "city's GYM LEADER."
 
 	para "I mean to bring"
@@ -75,7 +75,7 @@ LassConnie1AfterBattleText:
 	para "I'll pray for the"
 	line "#MON here, so"
 
-	para "JASMINE can come"
+	para "Rynn can come"
 	line "back to the GYM."
 	done
 
