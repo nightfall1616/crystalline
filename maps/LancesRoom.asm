@@ -205,72 +205,58 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "LANCE: I've been"
-	line "waiting for you."
+	text "RATIO: So. You"
+	line "finally arrived."
 
-	para "<PLAY_G>!"
+	para "<PLAY_G>."
 
-	para "I knew that you,"
-	line "with your skills,"
+	para "Your progress was"
+	line "predictable. Slow,"
+	cont "but predictable."
 
-	para "would eventually"
-	line "reach me here."
+	para "I am DR.RATIO."
+	line "CHAMPION, and the"
+	cont "smartest person"
+	cont "you will meet."
 
-	para "There's no need"
-	line "for words now."
+	para "...RICK disagrees."
+	line "RICK is wrong."
 
-	para "We will battle to"
-	line "determine who is"
+	para "Let us test your"
+	line "mediocrity."
 
-	para "the stronger of"
-	line "the two of us."
-
-	para "As the most power-"
-	line "ful trainer and as"
-
-	para "the #MON LEAGUE"
-	line "CHAMPION…"
-
-	para "I, LANCE the drag-"
-	line "on master, accept"
-	cont "your challenge!"
+	para "Prove me wrong. I"
+	line "insist."
 	done
 
 LanceBattleWinText:
 	text "…It's over."
 
-	para "But it's an odd"
-	line "feeling."
+	para "Hm. An error in"
+	line "my assumptions."
 
-	para "I'm not angry that"
-	line "I lost. In fact, I"
-	cont "feel happy."
+	para "I don't enjoy"
+	line "those. But I"
+	cont "respect them."
 
-	para "Happy that I"
-	line "witnessed the rise"
-
-	para "of a great new"
-	line "CHAMPION!"
+	para "Congratulations."
+	line "Truly."
 	done
 
 LanceBattleAfterText:
 	text "…Whew."
 
-	para "You have become"
-	line "truly powerful,"
+	para "You are no longer"
+	line "mediocre,"
 	cont "<PLAY_G>."
 
-	para "Your #MON have"
-	line "responded to your"
+	para "Your #MON trust"
+	line "you. That is not"
+	cont "a small thing."
 
-	para "strong and up-"
-	line "standing nature."
-
-	para "As a trainer, you"
-	line "will continue to"
-
-	para "grow strong with"
-	line "your #MON."
+	para "Keep learning."
+	line "That is the only"
+	cont "assignment."
 	done
 
 LancesRoomMaryOhNoOakText:
@@ -285,30 +271,17 @@ LancesRoomOakCongratulationsText:
 	text "PROF.OAK: Ah,"
 	line "<PLAY_G>!"
 
-	para "It's been a long"
-	line "while."
+	para "Three years. Last"
+	line "time I saw you,"
+	cont "you had a PIKACHU"
+	cont "and a nap habit."
 
-	para "You certainly look"
-	line "more impressive."
+	para "Now look at you."
+	line "CHAMPION."
 
-	para "Your conquest of"
-	line "the LEAGUE is just"
-	cont "fantastic!"
-
-	para "Your dedication,"
-	line "trust and love for"
-
-	para "your #MON made"
-	line "this happen."
-
-	para "Your #MON were"
-	line "outstanding too."
-
-	para "Because they be-"
-	line "lieved in you as a"
-
-	para "trainer, they per-"
-	line "severed."
+	para "Your #MON"
+	line "believed in you,"
+	cont "and you in them."
 
 	para "Congratulations,"
 	line "<PLAY_G>!"
@@ -321,12 +294,16 @@ LancesRoomMaryInterviewText:
 	done
 
 LancesRoomNoisyText:
-	text "LANCE: This is"
-	line "getting to be a"
-	cont "bit too noisy…"
+LancesRoomNoisyText:
+	text "RATIO: This is"
+	line "getting noisy."
 
-	para "<PLAY_G>, could you"
-	line "come with me?"
+	para "Noise lowers the"
+	line "average IQ of a"
+	cont "room."
+
+	para "<PLAY_G>, come"
+	line "with me."
 	done
 
 LancesRoomMaryNoInterviewText:

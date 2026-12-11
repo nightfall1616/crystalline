@@ -79,47 +79,44 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "I am BRUNO of the"
-	line "ELITE FOUR."
+	text "Greetings, friend."
 
-	para "I always train to"
-	line "the extreme be-"
-	cont "cause I believe in"
-	cont "our potential."
+	para "I am JESUS CHRIST,"
+	line "VAMPIRE HUNTER."
+	cont "ELITE FOUR, too."
 
-	para "That is how we"
-	line "became strong."
+	para "I have trained in"
+	line "the martial arts"
+	cont "to protect the"
+	cont "innocent."
 
-	para "Can you withstand"
-	line "our power?"
+	para "From vampires,"
+	line "mostly. Today,"
+	cont "from you."
 
-	para "Hm? I see no fear"
-	line "in you. You look"
-
-	para "determined. Per-"
-	line "fect for battle!"
+	para "...That came out"
+	line "wrong. Let's"
+	cont "spar!"
 
 	para "Ready, <PLAYER>?"
-	line "You will bow down"
-
-	para "to our overwhelm-"
-	line "ing power!"
-
-	para "Hoo hah!"
+	line "Hoo hah!"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "Why? How could we"
-	line "lose?"
+	text "A worthy foe!"
+	line "And no fangs!"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "Having lost, I"
-	line "have no right to"
-	cont "say anything…"
+	text "You fought with"
+	line "honor. Go on."
 
-	para "Go face your next"
-	line "challenge!"
+	para "If you see any"
+	line "vampires on the"
+	cont "way, call me."
+
+	para "I have a cell"
+	line "phone now."
 	done
 
 BrunosRoom_MapEvents:

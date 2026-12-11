@@ -79,52 +79,51 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "Fwahahahaha!"
+	text "Hey. Come on in."
+	line "No rush."
 
-	para "I am KOGA of the"
-	line "ELITE FOUR."
+	para "I'm Mr. Grady."
+	line "ELITE FOUR, I"
+	cont "guess. Titles"
+	cont "are just words."
 
-	para "I live in shadows,"
-	line "a ninja!"
+	para "My #MON use"
+	line "poison, sleep,"
+	cont "confusion."
 
-	para "My intricate style"
-	line "will confound and"
-	cont "destroy you!"
+	para "Slow stuff. You"
+	line "have to sit with"
+	cont "it a while."
 
-	para "Confusion, sleep,"
-	line "poison…"
+	para "Most people rush."
+	line "Don't rush."
 
-	para "Prepare to be the"
-	line "victim of my sin-"
-	cont "ister technique!"
-
-	para "Fwahahahaha!"
-
-	para "#MON is not"
-	line "merely about brute"
-
-	para "force--you shall"
-	line "see soon enough!"
+	para "...Okay. Ready"
+	line "when you are."
 	done
 
 KogaScript_KogaBeatenText:
-	text "Ah!"
-	line "You have proven"
-	cont "your worth!"
+	text "Ah. Nice."
+	line "Genuinely."
+
+	para "Good work. Really"
+	line "good work."
 	done
 
 KogaScript_KogaDefeatText:
-	text "I subjected you to"
-	line "everything I could"
-	cont "muster."
+	text "You know, losing"
+	line "isn't the end of"
+	cont "anything."
 
-	para "But my efforts"
-	line "failed. I must"
-	cont "hone my skills."
+	para "Somebody said you"
+	line "have to imagine"
+	cont "Sisyphus happy."
 
-	para "Go on to the next"
-	line "room, and put your"
-	cont "abilities to test!"
+	para "I'm pretty happy."
+
+	para "Next room's that"
+	line "way. Take your"
+	cont "time."
 	done
 
 KogasRoom_MapEvents:

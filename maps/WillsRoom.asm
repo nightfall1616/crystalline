@@ -79,51 +79,49 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "Welcome to #MON"
-	line "LEAGUE, <PLAYER>."
+	text "Oh great, another"
+	line "one. <PLAYER>,"
+	cont "right?"
 
-	para "Allow me to intro-"
-	line "duce myself. I am"
-	cont "WILL."
+	para "I'm RICK. Smartest"
+	line "guy in this room."
+	cont "And most rooms."
 
-	para "I have trained all"
-	line "around the world,"
+	para "Psychic #MON?"
+	line "Please. I've met"
+	cont "actual psychics."
 
-	para "making my psychic"
-	line "#MON powerful."
+	para "They were boring."
 
-	para "And, at last, I've"
-	line "been accepted into"
-	cont "the ELITE FOUR."
+	para "In infinite"
+	line "universes, you"
+	cont "lose to me."
 
-	para "I can only keep"
-	line "getting better!"
-
-	para "Losing is not an"
-	line "option!"
+	para "Let's make this"
+	line "one of them."
 	done
 
 WillScript_WillBeatenText:
-	text "I… I can't…"
-	line "believe it…"
+	text "Huh. Statistical"
+	line "outlier."
+
+	para "Annoying, but"
+	line "it happens."
 	done
 
 WillScript_WillDefeatText:
-	text "Even though I was"
-	line "defeated, I won't"
-	cont "change my course."
+	text "Fine. You win this"
+	line "universe."
 
-	para "I will continue"
-	line "battling until I"
+	para "Somewhere out"
+	line "there, I crushed"
+	cont "you. I'll just"
+	cont "think about that."
 
-	para "stand above all"
-	line "trainers!"
-
-	para "Now, <PLAYER>, move"
-	line "on and experience"
-
-	para "the true ferocity"
-	line "of the ELITE FOUR."
+	para "Go on, <PLAYER>."
+	line "Next room. And"
+	cont "don't pose on the"
+	cont "way out."
 	done
 
 WillsRoom_MapEvents:

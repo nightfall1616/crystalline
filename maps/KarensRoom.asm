@@ -79,55 +79,53 @@ KarensRoom_EnterMovement:
 	step_end
 
 KarenScript_KarenBeforeText:
-	text "I am KAREN of the"
-	line "ELITE FOUR."
+	text "heh. hey, kid."
 
-	para "You're <PLAYER>?"
-	line "How amusing."
+	para "i'm sans. ELITE"
+	line "FOUR. dark-types."
 
-	para "I love dark-type"
-	line "#MON."
+	para "you're <PLAYER>,"
+	line "right? cool."
 
-	para "I find their wild,"
-	line "tough image to be"
+	para "dark #MON are"
+	line "kinda like me."
+	cont "they look lazy."
 
-	para "so appealing. And"
-	line "they're so strong."
+	para "they're not."
 
-	para "Think you can take"
-	line "them? Just try to"
-	cont "entertain me."
+	para "i'd say this'll be"
+	line "a skele-ton of"
+	cont "fun."
 
-	para "Let's go."
+	para "...yeah, that one"
+	line "was bad. let's go."
 	done
 
 KarenScript_KarenBeatenText:
-	text "Well, aren't you"
-	line "good. I like that"
-	cont "in a trainer."
+	text "heh. nice."
+	line "you're a real"
+	cont "bone-afide pro."
 	done
 
 KarenScript_KarenDefeatText:
-	text "Strong #MON."
+	text "strong #MON."
 
-	para "Weak #MON."
+	para "weak #MON."
 
-	para "That is only the"
-	line "selfish perception"
-	cont "of people."
+	para "kid, that's just"
+	line "a number people"
+	cont "made up."
 
-	para "Truly skilled"
-	line "trainers should"
+	para "win with the ones"
+	line "you like. that's"
+	cont "the whole trick."
 
-	para "try to win with"
-	line "their favorites."
+	para "you get it. i can"
+	line "tell."
 
-	para "I like your style."
-	line "You understand"
-	cont "what's important."
-
-	para "Go on--the CHAM-"
-	line "PION is waiting."
+	para "go on. the champ"
+	line "is waiting. try"
+	cont "not to pose."
 	done
 
 KarensRoom_MapEvents:

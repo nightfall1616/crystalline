@@ -59,7 +59,7 @@ FuchsiaCityYoungsterText:
 	done
 
 FuchsiaCityPokefanMText:
-	text "KOGA's daughter"
+	text "Mr. Grady's daughter"
 	line "succeeded him as"
 
 	para "the GYM LEADER"

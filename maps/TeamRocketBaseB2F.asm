@@ -647,7 +647,7 @@ RocketBaseBossRetreatText:
 	done
 
 RocketBaseLancePostBattleText:
-	text "LANCE: That did"
+	text "Dr. Ratio: That did"
 	line "it. We defeated"
 
 	para "all the ROCKETS"
@@ -705,12 +705,12 @@ RockerBaseLanceElectrodeFaintText:
 	done
 
 RocketBaseLancesSideText:
-	text "LANCE: Leave this"
+	text "Dr. Ratio: Leave this"
 	line "side to me."
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "LANCE: That odd"
+	text "Dr. Ratio: That odd"
 	line "signal has finally"
 	cont "stopped."
 
@@ -784,7 +784,7 @@ RocketBaseLanceMonMasterText:
 	done
 
 LanceHealsText1:
-	text "LANCE: Are you all"
+	text "Dr. Ratio: Are you all"
 	line "right?"
 
 	para "Your #MON are"
@@ -796,7 +796,7 @@ LanceHealsText1:
 	done
 
 LanceHealsText2:
-	text "LANCE: <PLAY_G>,"
+	text "Dr. Ratio: <PLAY_G>,"
 	line "let's give it our"
 	cont "best for #MON."
 	done

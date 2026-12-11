@@ -467,7 +467,7 @@ DragonShrineMustIInformLanceText:
 	line "BADGE. Now."
 
 	para "…Or must I inform"
-	line "LANCE of this?"
+	line "Dr. Ratio of this?"
 	done
 
 DragonShrineElderScoldsClairText:
@@ -573,12 +573,12 @@ DragonShrineElder2Text:
 	cont "approval."
 
 	para "In fact, not since"
-	line "Master LANCE."
+	line "Master Dr. Ratio."
 	done
 
 DragonShrineElder3Text:
 	text "You know young"
-	line "Master LANCE?"
+	line "Master Dr. Ratio?"
 
 	para "He looks so much"
 	line "like our MASTER"

@@ -258,7 +258,7 @@ LakeOfRageLanceIntroText:
 	cont "rumors?"
 
 	para "You're <PLAYER>?"
-	line "I'm LANCE, a"
+	line "I'm Dr. Ratio, a"
 	cont "trainer like you."
 
 	para "I heard some ru-"
@@ -281,7 +281,7 @@ LakeOfRageLanceIntroText:
 	done
 
 LakeOfRageLanceRadioSignalText:
-	text "LANCE: Excellent!"
+	text "Dr. Ratio: Excellent!"
 
 	para "It seems that the"
 	line "LAKE's MAGIKARP"
@@ -306,7 +306,7 @@ LakeOfRageLanceRefusedText:
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "LANCE: Hm? Are you"
+	text "Dr. Ratio: Hm? Are you"
 	line "going to help me?"
 	done
 

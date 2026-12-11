@@ -278,7 +278,7 @@ CooltrainermPaulBeatenText:
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "LANCE wants to"
+	text "Dr. Ratio wants to"
 	line "see you again?"
 
 	para "Faust says he"

@@ -563,7 +563,7 @@ UndergroundRivalAfterText:
 	text "…I don't under-"
 	line "stand…"
 
-	para "Is what that LANCE"
+	para "Is what that Dr. Ratio"
 	line "guy said true?"
 
 	para "That I don't treat"
@@ -603,7 +603,7 @@ UndergroundRivalLossText:
 	line "ROCKET history."
 
 	para "And I'm going to"
-	line "grind that LANCE"
+	line "grind that Dr. Ratio"
 	cont "under my heels."
 	done
 

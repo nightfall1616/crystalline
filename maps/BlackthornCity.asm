@@ -178,7 +178,7 @@ Text_ClairIsBeaten:
 	line "of her losing to"
 
 	para "anyone other than"
-	line "LANCE."
+	line "Dr. Ratio."
 	done
 
 BlackthornGrampsRefusesEntryText:
