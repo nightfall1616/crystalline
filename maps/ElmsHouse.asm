@@ -75,7 +75,7 @@ ElmsHousePCText:
 	para "…"
 
 	para "It's a part of"
-	line "PROF.ELM's re-"
+	line "Mr.Babcock's re-"
 	cont "search papers."
 	done
 

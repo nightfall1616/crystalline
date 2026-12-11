@@ -111,7 +111,7 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "I'm FALKNER, the"
+	text "I'm Cat, the"
 	line "VIOLET #MON GYM"
 	cont "leader!"
 
@@ -225,7 +225,7 @@ BirdKeeperRodBeatenText:
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "FALKNER's skills"
+	text "Cat's skills"
 	line "are for real!"
 
 	para "Don't get cocky"
@@ -236,7 +236,7 @@ BirdKeeperRodAfterBattleText:
 BirdKeeperAbeSeenText:
 	text "Let me see if you"
 	line "are good enough to"
-	cont "face FALKNER!"
+	cont "face Cat!"
 	done
 
 BirdKeeperAbeBeatenText:

@@ -226,7 +226,7 @@ VioletCitySuperNerdText:
 	done
 
 VioletCityGrampsText:
-	text "FALKNER, from the"
+	text "Cat, from the"
 	line "VIOLET #MON"
 
 	para "GYM, is a fine"
@@ -258,7 +258,7 @@ VioletCitySignText:
 VioletGymSignText:
 	text "VIOLET CITY"
 	line "#MON GYM"
-	cont "LEADER: FALKNER"
+	cont "LEADER: Cat"
 
 	para "The Elegant Master"
 	line "of Flying #MON"

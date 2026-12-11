@@ -15,7 +15,7 @@ Route38EcruteakGateOfficerText:
 
 	para "NEW BARK TOWN?"
 
-	para "PROF.ELM lives"
+	para "Mr.Babcock lives"
 	line "over there, right?"
 
 	para "You've come a long"

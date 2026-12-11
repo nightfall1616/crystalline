@@ -724,7 +724,7 @@ AfterChikoritaMovement:
 	step_end
 
 ElmText_Intro:
-	text "ELM: <PLAY_G>!"
+	text "Babcock: <PLAY_G>!"
 	line "There you are!"
 
 	para "I needed to ask"
@@ -852,30 +852,30 @@ ElmText_LetYourMonBattleIt:
 	done
 
 LabWhereGoingText:
-	text "ELM: Wait! Where"
+	text "Babcock: Wait! Where"
 	line "are you going?"
 	done
 
 TakeCyndaquilText:
-	text "ELM: You'll take"
+	text "Babcock: You'll take"
 	line "CYNDAQUIL, the"
 	cont "fire #MON?"
 	done
 
 TakeTotodileText:
-	text "ELM: Do you want"
+	text "Babcock: Do you want"
 	line "TOTODILE, the"
 	cont "water #MON?"
 	done
 
 TakeChikoritaText:
-	text "ELM: So, you like"
+	text "Babcock: So, you like"
 	line "CHIKORITA, the"
 	cont "grass #MON?"
 	done
 
 DidntChooseStarterText:
-	text "ELM: Think it over"
+	text "Babcock: Think it over"
 	line "carefully."
 
 	para "Your partner is"
@@ -883,7 +883,7 @@ DidntChooseStarterText:
 	done
 
 ChoseStarterText:
-	text "ELM: I think"
+	text "Babcock: I think"
 	line "that's a great"
 	cont "#MON too!"
 	done
@@ -932,7 +932,7 @@ ElmDirectionsText3:
 	done
 
 GotElmsNumberText:
-	text "<PLAYER> got ELM's"
+	text "<PLAYER> got Babcock's"
 	line "phone number."
 	done
 
@@ -949,7 +949,7 @@ ElmDescribesMrPokemonText:
 ElmPokeBallText:
 	text "It contains a"
 	line "#MON caught by"
-	cont "PROF.ELM."
+	cont "Mr.Babcock."
 	done
 
 ElmsLabHealingMachineText1:
@@ -963,7 +963,7 @@ ElmsLabHealingMachineText2:
 	done
 
 ElmAfterTheftText1:
-	text "ELM: <PLAY_G>, this"
+	text "Babcock: <PLAY_G>, this"
 	line "is terrible…"
 
 	para "Oh, yes, what was"
@@ -974,11 +974,11 @@ ElmAfterTheftText1:
 ElmAfterTheftText2:
 	text "<PLAYER> handed"
 	line "the MYSTERY EGG to"
-	cont "PROF.ELM."
+	cont "Mr.Babcock."
 	done
 
 ElmAfterTheftText3:
-	text "ELM: This?"
+	text "Babcock: This?"
 	done
 
 ElmAfterTheftText4:
@@ -990,7 +990,7 @@ ElmAfterTheftText4:
 	done
 
 ElmAfterTheftText5:
-	text "ELM: What?!?"
+	text "Babcock: What?!?"
 
 	para "PROF.OAK gave you"
 	line "a #DEX?"
@@ -1036,7 +1036,7 @@ ElmAfterTheftText6:
 	done
 
 ElmStudyingEggText:
-	text "ELM: Don't give"
+	text "Babcock: Don't give"
 	line "up! I'll call if"
 
 	para "I learn anything"
@@ -1044,7 +1044,7 @@ ElmStudyingEggText:
 	done
 
 ElmAideHasEggText:
-	text "ELM: <PLAY_G>?"
+	text "Babcock: <PLAY_G>?"
 	line "Didn't you meet my"
 	cont "assistant?"
 
@@ -1060,7 +1060,7 @@ ElmAideHasEggText:
 	done
 
 ElmWaitingEggHatchText:
-	text "ELM: Hey, has that"
+	text "Babcock: Hey, has that"
 	line "EGG changed any?"
 	done
 
@@ -1073,7 +1073,7 @@ ElmThoughtEggHatchedText:
 	done
 
 ShowElmTogepiText1:
-	text "ELM: <PLAY_G>, you"
+	text "Babcock: <PLAY_G>, you"
 	line "look great!"
 	done
 
@@ -1127,7 +1127,7 @@ ElmGiveEverstoneText2:
 	done
 
 ElmText_CallYou:
-	text "ELM: <PLAY_G>, I'll"
+	text "Babcock: <PLAY_G>, I'll"
 	line "call you if any-"
 	cont "thing comes up."
 	done
@@ -1147,7 +1147,7 @@ AideText_AfterTheft:
 	done
 
 ElmGiveMasterBallText1:
-	text "ELM: Hi, <PLAY_G>!"
+	text "Babcock: Hi, <PLAY_G>!"
 	line "Thanks to you, my"
 
 	para "research is going"
@@ -1180,7 +1180,7 @@ ElmGiveMasterBallText2:
 	done
 
 ElmGiveTicketText1:
-	text "ELM: <PLAY_G>!"
+	text "Babcock: <PLAY_G>!"
 	line "There you are!"
 
 	para "I called because I"
@@ -1212,7 +1212,7 @@ ElmGiveTicketText2:
 ElmsLabMonEggText: ; unreferenced
 	text "It's the #MON"
 	line "EGG being studied"
-	cont "by PROF.ELM."
+	cont "by Mr.Babcock."
 	done
 
 AideText_GiveYouPotion:
@@ -1275,7 +1275,7 @@ ElmsLabOfficerText1:
 
 	para "I was just getting"
 	line "some information"
-	cont "from PROF.ELM."
+	cont "from Mr.Babcock."
 
 	para "Apparently, it was"
 	line "a young male with"
@@ -1356,7 +1356,7 @@ ElmsLabTravelTip4Text:
 
 ElmsLabTrashcanText:
 	text "The wrapper from"
-	line "the snack PROF.ELM"
+	line "the snack Mr.Babcock"
 	cont "ate is in there…"
 	done
 

@@ -146,7 +146,7 @@ ReceivedEeveeText:
 	done
 
 BillEeveeMayEvolveText:
-	text "BILL: PROF.ELM"
+	text "BILL: Mr.Babcock"
 	line "claims EEVEE may"
 
 	para "evolve in new and"

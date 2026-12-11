@@ -49,7 +49,7 @@ PlayersNeighborsDaughterText:
 	line "evolved #MON."
 
 	para "I was amazed by"
-	line "PROF.ELM's find-"
+	line "Mr.Babcock's find-"
 	cont "ings."
 
 	para "He's so famous for"
@@ -68,7 +68,7 @@ PlayersNeighborText:
 	line "adamant about"
 
 	para "becoming PROF."
-	line "ELM's assistant."
+	line "Babcock's assistant."
 
 	para "She really loves"
 	line "#MON!"

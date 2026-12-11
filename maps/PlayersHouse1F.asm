@@ -214,7 +214,7 @@ ElmsLookingForYouText:
 	text "Oh, <PLAYER>…! Our"
 	line "neighbor, PROF."
 
-	para "ELM, was looking"
+	para "Babcock, was looking"
 	line "for you."
 
 	para "He said he wanted"
@@ -291,7 +291,7 @@ InstructionsNextText:
 	done
 
 HurryUpElmIsWaitingText:
-	text "PROF.ELM is wait-"
+	text "Mr.Babcock is wait-"
 	line "ing for you."
 
 	para "Hurry up, baby!"
@@ -299,7 +299,7 @@ HurryUpElmIsWaitingText:
 
 SoWhatWasProfElmsErrandText:
 	text "So, what was PROF."
-	line "ELM's errand?"
+	line "Babcock's errand?"
 
 	para "…"
 
@@ -345,7 +345,7 @@ NeighborText:
 	line "adamant about"
 
 	para "becoming PROF."
-	line "ELM's assistant."
+	line "Babcock's assistant."
 
 	para "She really loves"
 	line "#MON!"

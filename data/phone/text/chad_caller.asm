@@ -96,7 +96,7 @@ ChadDaisyGossipText:
 
 ChadProfElmGossipText:
 	text "Everyone's talking"
-	line "about PROF.ELM."
+	line "about Mr.Babcock."
 
 	para "He used to be an"
 	line "assistant to the"

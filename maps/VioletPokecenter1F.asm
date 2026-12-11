@@ -107,7 +107,7 @@ VioletPokecenterElmsAideFavorText:
 	text "<PLAY_G>, long"
 	line "time, no see."
 
-	para "PROF.ELM asked me"
+	para "Mr.Babcock asked me"
 	line "to find you."
 
 	para "He has another"
@@ -133,7 +133,7 @@ VioletPokecenterElmsAideGiveEggText:
 	cont "we can rely on."
 
 	para "Please call PROF."
-	line "ELM when that EGG"
+	line "Babcock when that EGG"
 	cont "hatches!"
 	done
 
@@ -148,7 +148,7 @@ VioletCityElmsAideFullPartyText:
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "B-but… PROF.ELM"
+	text "B-but… Mr.Babcock"
 	line "asked for you…"
 	done
 

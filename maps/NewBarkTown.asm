@@ -241,7 +241,7 @@ Text_CallMomOnGear:
 Text_ElmDiscoveredNewMon:
 	text "Yo, <PLAYER>!"
 
-	para "I hear PROF.ELM"
+	para "I hear Mr.Babcock"
 	line "discovered some"
 	cont "new #MON."
 	done
@@ -250,7 +250,7 @@ NewBarkTownRivalText1:
 	text "<……>"
 
 	para "So this is the"
-	line "famous ELM #MON"
+	line "famous Babcock #MON"
 	cont "LAB…"
 	done
 
@@ -272,11 +272,11 @@ NewBarkTownPlayersHouseSignText:
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ELM #MON LAB"
+	text "Babcock #MON LAB"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "ELM'S HOUSE"
+	text "Babcock'S HOUSE"
 	done
 
 NewBarkTown_MapEvents:

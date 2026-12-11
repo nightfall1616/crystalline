@@ -174,13 +174,13 @@ MrPokemonIntroText1:
 	text "Hello, hello! You"
 	line "must be <PLAY_G>."
 
-	para "PROF.ELM said that"
+	para "Mr.Babcock said that"
 	line "you would visit."
 	done
 
 MrPokemonIntroText2:
 	text "This is what I"
-	line "want PROF.ELM to"
+	line "want Mr.Babcock to"
 	cont "examine."
 	done
 
@@ -199,10 +199,10 @@ MrPokemonIntroText3:
 
 	para "I was intrigued,"
 	line "so I sent mail to"
-	cont "PROF.ELM."
+	cont "Mr.Babcock."
 
 	para "For #MON evolu-"
-	line "tion, PROF.ELM is"
+	line "tion, Mr.Babcock is"
 	cont "the authority."
 	done
 
@@ -214,12 +214,12 @@ MrPokemonIntroText4:
 MrPokemonIntroText5:
 	text "If my assumption"
 	line "is correct, PROF."
-	cont "ELM will know it."
+	cont "Babcock will know it."
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
 	text "You are returning"
-	line "to PROF.ELM?"
+	line "to Mr.Babcock?"
 
 	para "Here. Your #MON"
 	line "should have some"
@@ -253,7 +253,7 @@ MrPokemonsHouse_OakText1:
 	para "I heard you were"
 	line "running an errand"
 
-	para "for PROF.ELM, so I"
+	para "for Mr.Babcock, so I"
 	line "waited here."
 
 	para "Oh! What's this?"
@@ -264,13 +264,13 @@ MrPokemonsHouse_OakText1:
 	para "Hm, I see!"
 
 	para "I understand why"
-	line "PROF.ELM gave you"
+	line "Mr.Babcock gave you"
 
 	para "a #MON for this"
 	line "errand."
 
 	para "To researchers"
-	line "like PROF.ELM and"
+	line "like Mr.Babcock and"
 
 	para "I, #MON are our"
 	line "friends."
