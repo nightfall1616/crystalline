@@ -417,7 +417,7 @@ KurtsHouseSignText:
 AzaleaGymSignText:
 	text "AZALEA TOWN"
 	line "#MON GYM"
-	cont "LEADER: BUGSY"
+	cont "LEADER: Isaac"
 
 	para "The Walking"
 	line "Bug #MON"

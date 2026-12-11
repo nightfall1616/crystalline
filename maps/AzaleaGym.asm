@@ -148,32 +148,34 @@ AzaleaGymStatue:
 	jumpstd GymStatue2Script
 
 BugsyText_INeverLose:
-	text "I'm BUGSY!"
-	line "I never lose when"
+	text "Oh. It's you."
+	line "Of course it is."
 
-	para "it comes to bug"
-	line "#MON."
+	para "I'm ISAAC. I"
+	line "study bugs. The"
+	cont "small ones that"
+	cont "nobody notices."
 
-	para "My research is"
-	line "going to make me"
+	para "Bugs don't waste"
+	line "movement. They"
+	cont "don't pose."
 
-	para "the authority on"
-	line "bug #MON!"
+	para "You could learn"
+	line "from that."
 
-	para "Let me demonstrate"
-	line "what I've learned"
-	cont "from my studies."
+	para "Let's see if"
+	line "you have."
 	done
 
 BugsyText_ResearchIncomplete:
-	text "Whoa, amazing!"
-	line "You're an expert"
-	cont "on #MON!"
+	text "...Huh. Clean."
+	line "No wasted moves."
 
 	para "My research isn't"
-	line "complete yet."
+	line "done. It never"
+	cont "is."
 
-	para "OK, you win. Take"
+	para "Fine. You earned"
 	line "this BADGE."
 	done
 
@@ -183,103 +185,103 @@ Text_ReceivedHiveBadge:
 	done
 
 BugsyText_HiveBadgeSpeech:
-	text "Do you know the"
-	line "benefits of HIVE-"
-	cont "BADGE?"
+	text "That's the HIVE-"
+	line "BADGE."
 
-	para "If you have it,"
-	line "#MON up to L30"
+	para "With it, #MON"
+	line "up to L30 obey"
+	cont "you. Even traded"
+	cont "ones."
 
-	para "will obey you,"
-	line "even traded ones."
+	para "And #MON with"
+	line "CUT can use it"
+	cont "outside battle."
 
-	para "#MON that know"
-	line "CUT will be able"
+	para "...HIVE. Don't"
+	line "make the joke."
 
-	para "to use it outside"
-	line "of battle too."
-
-	para "Here, I also want"
-	line "you to have this."
+	para "Here. Take this"
+	line "too."
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "TM49 contains"
-	line "FURY CUTTER."
+	text "TM49. FURY"
+	line "CUTTER."
 
-	para "If you don't miss,"
-	line "it gets stronger"
-	cont "every turn."
+	para "Each hit in a row"
+	line "gets stronger."
 
-	para "The longer your"
-	line "battle goes, the"
-	cont "better it gets."
+	para "Miss once and it"
+	line "resets. No"
+	cont "shortcuts."
 
-	para "Isn't that great?"
-	line "I discovered it!"
+	para "Patient. Precise."
+	line "Hard. That's how"
+	cont "bugs fight."
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "Bug #MON are"
-	line "deep. There are"
+	text "Bugs go deeper"
+	line "than people"
+	cont "think."
 
-	para "many mysteries to"
-	line "be explored."
+	para "Whole kingdoms"
+	line "under the floor,"
+	cont "if you dig."
 
-	para "Study your favor-"
-	line "ites thoroughly."
+	para "I'm still mapping"
+	line "mine."
 	done
 
 BugCatcherBennySeenText:
-	text "Bug #MON evolve"
-	line "young. So they get"
+	text "Bugs evolve fast."
+	line "Fast is good."
 
-	para "stronger that much"
-	line "faster."
+	para "ISAAC says slow"
+	line "is better. I'm"
+	cont "testing that."
 	done
 
 BugCatcherBennyBeatenText:
-	text "Just evolving"
-	line "isn't enough!"
+	text "Slow wins. Ugh."
+	line "He was right."
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "#MON become"
-	line "stronger if they"
-	cont "evolve. Really!"
+	text "Don't tell ISAAC"
+	line "he was right."
+
+	para "He'll just nod."
+	line "It's worse."
 	done
 
 BugCatcherAlSeenText:
-	text "Bug #MON are"
-	line "cool and tough!"
-
-	para "I'll prove it to"
-	line "you!"
+	text "Bugs are cool and"
+	line "tough! I'll prove"
+	cont "it!"
 	done
 
 BugCatcherAlBeatenText:
-	text "You proved how"
-	line "tough you are…"
+	text "You proved you're"
+	line "tougher…"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "They're so cool,"
-	line "but most girls"
+	text "ISAAC has a whole"
+	line "notebook of bug"
+	cont "sketches."
 
-	para "don't like bug"
-	line "#MON."
-
-	para "I don't know why…"
+	para "He won't let"
+	line "anyone see it."
 	done
 
 BugCatcherJoshSeenText:
 	text "You saved all the"
-	line "SLOWPOKE? Whew,"
-	cont "you're mighty!"
+	line "SLOWPOKE?"
 
-	para "But my grown-up"
-	line "#MON are pretty"
-	cont "tough too!"
+	para "ISAAC said you"
+	line "would. He said it"
+	cont "like a fact."
 	done
 
 BugCatcherJoshBeatenText:
@@ -287,76 +289,67 @@ BugCatcherJoshBeatenText:
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "I guess I should"
-	line "teach them better"
-	cont "moves…"
+	text "He's never wrong."
+	line "It's annoying."
 	done
 
 TwinsAmyandmay1SeenText:
-	text "AMY: Hi! Are you"
-	line "challenging the"
-	cont "LEADER? No way!"
+	text "AMY: You want"
+	line "ISAAC? Get in"
+	cont "line!"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "AMY & MAY: We"
+	line "lost in sync!"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "AMY: You're"
-	line "really strong!"
+	text "AMY: ISAAC says"
+	line "we're very in"
+	cont "sync. Thanks!"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "MAY: You want to"
-	line "see the LEADER?"
-	cont "We come first!"
+	text "MAY: We battle as"
+	line "one. Like a"
+	cont "hive!"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "AMY & MAY: We"
+	line "lost in sync!"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "MAY: Our bug #-"
-	line "MON lost! Oh, what"
-	cont "a shame."
+	text "MAY: ISAAC says"
+	line "hives work best"
+	cont "together. Cute."
 	done
 
 AzaleaGymGuideText:
 	text "Yo, challenger!"
 
-	para "BUGSY's young, but"
-	line "his knowledge of"
+	para "ISAAC's quiet, but"
+	line "he knows bugs"
+	cont "inside and out."
 
-	para "bug #MON is for"
-	line "real."
+	para "Bug #MON hate"
+	line "fire. FLYING moves"
+	cont "work too."
 
-	para "It's going to be"
-	line "tough without my"
-	cont "advice."
-
-	para "Let's see… Bug"
-	line "#MON don't like"
-	cont "fire."
-
-	para "Flying-type moves"
-	line "are super-effec-"
-	cont "tive too."
+	para "And don't strike"
+	line "a pose mid-fight."
+	cont "He notices."
 	done
 
 AzaleaGymGuideWinText:
-	text "Well done! That"
-	line "was a great clash"
+	text "Well done! Two"
+	line "trainers, zero"
+	cont "wasted moves."
 
-	para "of talented young"
-	line "trainers."
-
-	para "With people like"
-	line "you, the future of"
-	cont "#MON is bright!"
+	para "...Okay, one."
+	line "You posed."
 	done
 
 AzaleaGym_MapEvents:
