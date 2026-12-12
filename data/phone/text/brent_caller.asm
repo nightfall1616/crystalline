@@ -36,7 +36,7 @@ BrentLostAMonText:
 	para "didn't have any"
 	line "# BALLS…"
 
-	para "Would BILL laugh"
+	para "Would POLO laugh"
 	line "at my mistakes?"
 	done
 
@@ -65,7 +65,7 @@ BrentHangUpText:
 
 BrentFatherGossipText:
 	text "Did you know…?"
-	line "BILL's father is"
+	line "POLO's father is"
 
 	para "supposed to be a"
 	line "great #MANIAC."
@@ -73,7 +73,7 @@ BrentFatherGossipText:
 
 BrentGrandpaGossipText:
 	text "Did you know…?"
-	line "Apparently BILL's"
+	line "Apparently POLO's"
 
 	para "grandpa isn't a"
 	line "#MANIAC."
@@ -81,13 +81,13 @@ BrentGrandpaGossipText:
 
 BrentGoldenrodGossipText:
 	text "Did you know…?"
-	line "BILL's originally"
+	line "POLO's originally"
 	cont "from GOLDENROD."
 	done
 
 BrentRoute25GossipText:
 	text "Did you know…?"
-	line "BILL evidently"
+	line "POLO evidently"
 
 	para "lives on ROUTE 25"
 	line "in KANTO."
@@ -97,13 +97,13 @@ BrentAbraGossipText:
 	text "Did you know…?"
 	line "ABRA was the first"
 
-	para "#MON that BILL"
+	para "#MON that POLO"
 	line "ostensibly caught."
 	done
 
 BrentSisterGossipText:
 	text "Did you know…?"
-	line "BILL's younger"
+	line "POLO's younger"
 
 	para "sister apparently"
 	line "can't wink."
@@ -111,7 +111,7 @@ BrentSisterGossipText:
 
 BrentMilkGossipText:
 	text "Did you know…?"
-	line "BILL supposedly"
+	line "POLO supposedly"
 
 	para "hates milk and"
 	line "can't drink it."
@@ -119,7 +119,7 @@ BrentMilkGossipText:
 
 BrentBattlingGossipText:
 	text "Did you know…?"
-	line "Evidently, BILL"
+	line "Evidently, POLO"
 
 	para "isn't very good at"
 	line "battling."
@@ -127,7 +127,7 @@ BrentBattlingGossipText:
 
 BrentFlowerShopGossipText:
 	text "Did you know…?"
-	line "BILL appears to"
+	line "POLO appears to"
 
 	para "like the lady at"
 	line "the FLOWER SHOP."
@@ -135,7 +135,7 @@ BrentFlowerShopGossipText:
 
 BrentKimonoGirlGossipText:
 	text "Did you know…?"
-	line "BILL's mother is"
+	line "POLO's mother is"
 
 	para "said to have been"
 	line "a KIMONO GIRL."
@@ -143,7 +143,7 @@ BrentKimonoGirlGossipText:
 
 BrentSorryImTooBusyText:
 	text "You wanted to hear"
-	line "about BILL?"
+	line "about POLO?"
 
 	para "Sorry, but I'm too"
 	line "busy for you."

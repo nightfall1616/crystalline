@@ -60,7 +60,7 @@ ViridianPokecenter1FCooltrainerFText:
 	cont "gone."
 
 	para "I wonder what be-"
-	line "came of BLAINE,"
+	line "came of SZALAY,"
 	cont "the GYM LEADER."
 	done
 

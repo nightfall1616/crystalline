@@ -294,7 +294,6 @@ LancesRoomMaryInterviewText:
 	done
 
 LancesRoomNoisyText:
-LancesRoomNoisyText:
 	text "RATIO: This is"
 	line "getting noisy."
 

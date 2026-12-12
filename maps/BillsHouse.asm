@@ -210,14 +210,16 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "Hm? You know BILL?"
+	text "Hm? You know POLO?"
 	line "He's my grandson."
 
-	para "He's in JOHTO. He"
-	line "does something"
+	para "SPECIALIST POLO,"
+	line "he calls himself"
+	cont "now. Hah!"
 
-	para "with PCs, so I'm"
-	line "house-sitting."
+	para "He's in JOHTO"
+	line "fixing PCs, so"
+	cont "I'm house-sitting."
 	done
 
 BillsGrandpaAskToSeeMonText:
@@ -264,11 +266,13 @@ BillsGrandpaShownAllThePokemonText:
 	line "me so many cute"
 	cont "#MON."
 
-	para "I really enjoyed"
-	line "myself. I'm glad"
+	para "That boy with the"
+	line "PIKACHU… you look"
+	cont "a lot like him."
 
-	para "I've lived such a"
-	line "long life."
+	para "I'm glad I've"
+	line "lived such a long"
+	cont "life."
 	done
 
 BillsGrandpaWrongPokemonText:
@@ -280,7 +284,7 @@ BillsGrandpaWrongPokemonText:
 	done
 
 BillsGrandpaLickitungText:
-	text "My grandson BILL"
+	text "My grandson POLO"
 	line "told me about a"
 
 	para "#MON that has a"
@@ -315,7 +319,7 @@ BillsGrandpaStaryuText:
 	done
 
 BillsGrandpaGrowlitheText:
-	text "BILL told me about"
+	text "POLO told me about"
 	line "a #MON that is"
 
 	para "very loyal to its"
@@ -336,16 +340,15 @@ BillsGrandpaVulpixText:
 	done
 
 BillsGrandpaPichuText:
-	text "Do you know that"
-	line "hugely popular"
-	cont "#MON?"
+	text "Years ago, a boy"
+	line "came by with a"
+	cont "PIKACHU."
 
-	para "The #MON that"
-	line "has a yellow body"
-	cont "and red cheeks."
+	para "It never left his"
+	line "side. Not once."
 
 	para "I would love to"
-	line "see what it looks"
+	line "see what one looks"
 
 	para "like before it"
 	line "evolves."

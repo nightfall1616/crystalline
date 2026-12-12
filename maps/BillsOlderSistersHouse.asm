@@ -15,7 +15,7 @@ BillsOlderSistersHouseYoungsterScript:
 
 BillsOlderSisterText:
 	text "My grandpa is at "
-	line "my brother BILL's"
+	line "My brother POLO's"
 	cont "on CERULEAN CAPE."
 	done
 

@@ -1233,7 +1233,7 @@ _WaitButtonText::
 _BallSentToPCText::
 	text_ram wMonOrItemNameBuffer
 	text " was"
-	line "sent to BILL's PC."
+	line "sent to POLO's PC."
 	prompt
 
 _NewDexDataText::

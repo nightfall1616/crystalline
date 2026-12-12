@@ -239,21 +239,36 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "Whew! Thanks for"
-	line "coming along."
+	text "CAPTAIN ALEX:"
+	line "Whew!"
 
-	para "Keeping that lit-"
-	line "tle girl amused"
-	cont "was exhausting."
+	para "I am the strongest"
+	line "soldier in UGANDA."
+
+	para "A commando!"
+
+	para "But that little"
+	line "girl? She almost"
+	cont "defeated me."
+
+	para "Thanks for the"
+	line "backup, soldier."
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "How do you like"
-	line "S.S.AQUA's ride?"
+	text "CAPTAIN ALEX: How"
+	line "do you like the"
+	cont "S.S.AQUA?"
 
-	para "She practically"
-	line "skates across the"
-	cont "waves."
+	para "She skates across"
+	line "the waves like a"
+	cont "kung fu master."
+
+	para "Everyone in UGANDA"
+	line "knows kung fu."
+
+	para "Expect the"
+	line "unexpected!"
 	done
 
 SSAquaCantFindGranddaughterText:
@@ -293,11 +308,11 @@ SSAquaGrandpaTravellingText:
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "CAPTAIN, play with"
-	line "me, please?"
+	text "CAPTAIN ALEX, play"
+	line "with me, please?"
 
-	para "I'm bored! I want"
-	line "to play more!"
+	para "Do the commando"
+	line "roll again!"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
@@ -319,7 +334,7 @@ SSAquaGranddaughterWasPlayingMText:
 	text "Grandpa, here I"
 	line "am! I was playing"
 
-	para "with the CAPTAIN"
+	para "with CAPTAIN ALEX"
 	line "and this guy!"
 	done
 
@@ -327,7 +342,7 @@ SSAquaGranddaughterWasPlayingFText:
 	text "Grandpa, here I"
 	line "am! I was playing"
 
-	para "with the CAPTAIN"
+	para "with CAPTAIN ALEX"
 	line "and this big girl!"
 	done
 
@@ -458,6 +473,10 @@ SSAquaHasArrivedVermilionText:
 	text "FAST SHIP S.S.AQUA"
 	line "has arrived in"
 	cont "VERMILION CITY."
+
+	para "CAPTAIN ALEX: Go,"
+	line "soldier! KANTO"
+	cont "awaits!"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

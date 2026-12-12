@@ -439,7 +439,6 @@ DragonShrineQuestion5Text:
 	done
 
 DragonShrinePassedTestText:
-DragonShrinePassedTestText:
 	text "Hm… I see…"
 
 	para "You care deeply"

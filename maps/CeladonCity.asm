@@ -200,7 +200,7 @@ CeladonCitySignText:
 CeladonGymSignText:
 	text "CELADON CITY"
 	line "#MON GYM"
-	cont "LEADER: ERIKA"
+	cont "LEADER: STATIC"
 
 	para "The Nature-Loving"
 	line "Princess"

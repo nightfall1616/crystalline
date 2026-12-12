@@ -299,7 +299,7 @@ InitializeNPCNames:
 	ret
 
 .Rival:  db "???@"
-.Red:    db "RED@"
+.Red:    db "J@"
 .Green:  db "GREEN@"
 .Mom:    db "MOM@"
 

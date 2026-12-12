@@ -35,35 +35,36 @@ RedsHouse1FBookshelf:
 RedsMomText1:
 	text "Hi!"
 
-	para "RED's been away"
-	line "for a long time."
+	para "…Oh. For a"
+	line "second, I thought"
+	cont "you were J."
+
+	para "You look just like"
+	line "him. Three years"
+	cont "ago, anyway."
+
+	para "He went up MT."
+	line "SILVER and never"
+	cont "came down."
 
 	para "He hasn't called"
-	line "either, so I have"
+	line "either."
 
-	para "no idea where he"
-	line "is or what he's"
-	cont "been doing."
-
-	para "They say that no"
-	line "word is proof that"
-
-	para "he's doing fine,"
-	line "but I do worry"
-	cont "about him."
+	para "They say no word"
+	line "means he's fine,"
+	cont "but I do worry."
 	done
 
 RedsMomText2:
-	text "I worry about RED"
-	line "getting hurt or"
+	text "If you see him up"
+	line "there…"
 
-	para "sick, but he's a"
-	line "boy. I'm proud"
+	para "Tell him to come"
+	line "home for dinner."
 
-	para "that he is doing"
-	line "what he wants to"
-
-	para "do."
+	para "And tell him his"
+	line "PIKACHU is welcome"
+	cont "too."
 	done
 
 RedsHouse1FTVText:

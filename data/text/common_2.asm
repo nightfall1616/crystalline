@@ -916,7 +916,7 @@ _MonNumberText:: ; unreferenced
 _WasSentToBillsPCText::
 	text_ram wStringBuffer1
 	text " was"
-	line "sent to BILL's PC."
+	line "sent to POLO's PC."
 	prompt
 
 _PCGottaHavePokemonText::
@@ -1157,7 +1157,7 @@ _PokecenterPCWhoseText::
 	done
 
 _PokecenterBillsPCText::
-	text "BILL's PC"
+	text "POLO's PC"
 	line "accessed."
 
 	para "#MON Storage"

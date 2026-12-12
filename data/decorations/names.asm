@@ -23,8 +23,8 @@ DecorationNames:
 	li "PIKACHU"
 	li "PINK"
 	li "POLKADOT"
-	li "RED"
-	li "BLUE"
+	li "J"
+	li "Anders"
 	li "YELLOW"
 	li "GREEN"
 	assert_list_length NUM_DECO_NAMES

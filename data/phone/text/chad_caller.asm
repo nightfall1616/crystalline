@@ -70,7 +70,7 @@ ChadHangUpText:
 	done
 
 ChadBlueGossipText:
-	text "Do you know BLUE?"
+	text "Do you know Anders?"
 
 	para "He's PROF.OAK's"
 	line "grandson and a"

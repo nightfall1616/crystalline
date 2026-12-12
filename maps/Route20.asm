@@ -107,7 +107,7 @@ CinnabarGymSignText:
 	line "sign say?"
 
 	para "CINNABAR GYM"
-	line "LEADER: BLAINE"
+	line "HERR: SZALAY"
 	done
 
 Route20_MapEvents:

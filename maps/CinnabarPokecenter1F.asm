@@ -19,7 +19,7 @@ CinnabarPokecenter1FFisherScript:
 
 CinnabarPokecenter1FCooltrainerFText:
 	text "CINNABAR GYM's"
-	line "BLAINE apparently"
+	line "SZALAY apparently"
 
 	para "lives alone in the"
 	line "SEAFOAM ISLANDS"

@@ -152,18 +152,18 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "ELDER: You are in-"
-	line "deed skilled as a"
-	cont "trainer."
+	text "RAMATTRA: You are"
+	line "skilled. I will"
+	cont "not deny that."
 
 	para "As promised, here"
 	line "is your HM."
 
-	para "But let me say"
-	line "this: You should"
+	para "But hear me."
 
-	para "treat your"
-	line "#MON better."
+	para "I was built as a"
+	line "tool. I know how"
+	cont "it feels."
 
 	para "The way you battle"
 	line "is far too harsh."
@@ -176,12 +176,11 @@ SproutTowerRivalOnlyCareAboutStrongText:
 	text "…"
 	line "…Humph!"
 
-	para "He claims to be"
-	line "the ELDER but"
-	cont "he's weak."
+	para "A machine telling"
+	line "me how to treat"
+	cont "#MON?"
 
-	para "It stands to"
-	line "reason."
+	para "Pathetic."
 
 	para "I'd never lose to"
 	line "fools who babble"
@@ -204,41 +203,42 @@ SproutTowerRivalUsedEscapeRopeText:
 	done
 
 SageLiSeenText:
-	text "So good of you to"
-	line "come here!"
+	text "Welcome, child."
 
-	para "SPROUT TOWER is a"
-	line "place of training."
+	para "I once walked"
+	line "among monks who"
+	cont "sought peace."
 
-	para "People and #MON"
-	line "test their bonds"
+	para "I learned their"
+	line "patience."
 
-	para "to build a bright"
-	line "future together."
+	para "And I learned"
+	line "where it ends."
+
+	para "This tower tests"
+	line "the bond between"
+	cont "you and #MON."
 
 	para "I am the final"
 	line "test."
 
-	para "Allow me to check"
-	line "the ties between"
-
-	para "your #MON and"
-	line "you!"
+	para "Show me that bond"
+	line "is real."
 	done
 
 SageLiBeatenText:
-	text "Ah, excellent!"
+	text "…Real, then."
 	done
 
 SageLiTakeThisFlashText:
-	text "You and your #-"
-	line "MON should have"
-
-	para "no problem using"
-	line "this move."
+	text "Your bond holds."
 
 	para "Take this FLASH"
 	line "HM."
+
+	para "Light, for those"
+	line "who walk in the"
+	cont "dark."
 	done
 
 SageLiFlashExplanationText:
@@ -254,9 +254,13 @@ SageLiFlashExplanationText:
 	done
 
 SageLiAfterBattleText:
-	text "I hope you learn"
-	line "and grow from your"
-	cont "journey."
+	text "Humans, machines,"
+	line "#MON…"
+
+	para "None of us are"
+	line "tools."
+
+	para "Remember that."
 	done
 
 SageJinSeenText:

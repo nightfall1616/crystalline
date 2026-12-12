@@ -181,7 +181,7 @@ VioletPokecenterMobileAdapterText: ; unreferenced
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "A guy named BILL"
+	text "A guy named POLO"
 	line "made the #MON"
 	cont "PC storage system."
 	done

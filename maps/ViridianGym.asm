@@ -62,49 +62,42 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "BLUE: Yo! Finally"
-	line "got here, huh?"
+	text "Anders: Yo,"
+	line "<PLAY_G>!"
 
-	para "I wasn't in the"
-	line "mood at CINNABAR,"
+	para "Three years. You"
+	line "beat me for the"
+	cont "title with a"
+	cont "PIKACHU. Just one."
 
-	para "but now I'm ready"
-	line "to battle you."
+	para "One PIKACHU!"
+	line "Do you know how"
+	cont "that looks on a"
+	cont "resume?"
 
-	para "…"
+	para "I was not in the"
+	line "mood at CINNABAR."
 
-	para "You're telling me"
-	line "you conquered all"
-	cont "the GYMS in JOHTO?"
+	para "But I am now."
 
-	para "Heh! JOHTO's GYMS"
-	line "must be pretty"
-	cont "pathetic then."
+	para "…You beat every"
+	line "GYM in JOHTO too?"
 
-	para "Hey, don't worry"
-	line "about it."
+	para "Figures."
 
-	para "I'll know if you"
-	line "are good or not by"
-
-	para "battling you right"
-	line "now."
-
-	para "Ready, JOHTO"
-	line "CHAMP?"
+	para "Alright, CHAMP."
+	line "Rematch. No"
+	cont "PIKACHU tricks."
 	done
 
 LeaderBlueWinText:
-	text "BLUE: What?"
+	text "Anders: …No way."
 
-	para "How the heck did I"
-	line "lose to you?"
+	para "Again?!"
 
-	para "…"
-
-	para "Tch, all right…"
-	line "Here, take this--"
-	cont "it's EARTHBADGE."
+	para "Tch. Fine."
+	line "Take it. It's the"
+	cont "EARTHBADGE."
 	done
 
 Text_ReceivedEarthBadge:
@@ -113,27 +106,28 @@ Text_ReceivedEarthBadge:
 	done
 
 LeaderBlueAfterText:
-	text "BLUE: …"
+	text "Anders: …"
 
-	para "All right, I was"
-	line "wrong. You're the"
+	para "Okay. I get it."
+	line "You're not lucky."
 
-	para "real deal. You are"
-	line "a good trainer."
+	para "You're just good."
+	line "Annoyingly good."
 
 	para "But I'm going to"
 	line "beat you someday."
 
-	para "Don't you forget"
-	line "it!"
+	para "Bring the PIKACHU"
+	line "next time. I want"
+	cont "my revenge on it."
 	done
 
 LeaderBlueEpilogueText:
-	text "BLUE: Listen, you."
+	text "Anders: Listen."
 
-	para "You'd better not"
-	line "lose until I beat"
-	cont "you. Got it?"
+	para "Don't you dare"
+	line "lose to anyone"
+	cont "before me. Got it?"
 	done
 
 ViridianGymGuideText:
@@ -144,27 +138,29 @@ ViridianGymGuideText:
 	line "Looks like you're"
 	cont "on a roll."
 
-	para "The GYM LEADER is"
-	line "a guy who battled"
+	para "The GYM LEADER was"
+	line "CHAMPION once,"
+	cont "three years ago."
 
-	para "the CHAMPION three"
-	line "years ago."
+	para "For about five"
+	line "minutes."
 
-	para "He's no pushover."
+	para "Then some kid"
+	line "with a PIKACHU"
+	cont "showed up."
 
-	para "Give it everything"
-	line "you've got!"
+	para "…Wait. That was"
+	line "you, wasn't it?"
 	done
 
 ViridianGymGuideWinText:
 	text "Man, you are truly"
 	line "tough…"
 
-	para "That was a heck of"
-	line "an inspirational"
+	para "He's going to sulk"
+	line "for a week."
 
-	para "battle. It brought"
-	line "tears to my eyes."
+	para "Again."
 	done
 
 ViridianGym_MapEvents:

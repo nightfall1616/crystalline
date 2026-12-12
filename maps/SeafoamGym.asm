@@ -61,38 +61,39 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "BLAINE: Waaah!"
+	text "SZALAY: Guten Tag!"
 
-	para "My GYM in CINNABAR"
-	line "burned down."
+	para "Ach. My GYM in"
+	line "CINNABAR burned"
+	cont "down."
 
-	para "My fire-breathing"
-	line "#MON and I are"
+	para "The volcano. No"
+	line "save point. No"
+	cont "respawn."
 
-	para "homeless because"
-	line "of the volcano."
+	para "So now I teach"
+	line "from this cave."
 
-	para "Waaah!"
+	para "Na ja. A GYM can"
+	line "be anywhere."
 
-	para "But I'm back in"
-	line "business as a GYM"
+	para "I am HERR DR."
+	line "SZALAY. GYM"
+	cont "LEADER, gamer,"
+	cont "and teacher."
 
-	para "LEADER here in"
-	line "this cave."
+	para "Today's lesson:"
+	line "fire."
 
-	para "If you can beat"
-	line "me, I'll give you"
-	cont "a BADGE."
-
-	para "Ha! You'd better"
-	line "have BURN HEAL!"
+	para "Hausaufgaben: buy"
+	line "BURN HEAL. Los!"
 	done
 
 BlaineWinLossText:
-	text "BLAINE: Awesome."
-	line "I've burned out…"
+	text "SZALAY: Wunderbar!"
+	line "GG, GG."
 
-	para "You've earned"
+	para "You've earned the"
 	line "VOLCANOBADGE!"
 	done
 
@@ -102,25 +103,26 @@ ReceivedVolcanoBadgeText:
 	done
 
 BlaineAfterBattleText:
-	text "BLAINE: I did lose"
-	line "this time, but I'm"
+	text "SZALAY: Sehr gut."
 
-	para "going to win the"
-	line "next time."
+	para "That was a clean"
+	line "run. No cheese."
 
 	para "When I rebuild my"
 	line "CINNABAR GYM,"
 
-	para "we'll have to have"
-	line "a rematch."
+	para "we play again."
+	line "Best of three."
 	done
 
 BlaineFightDoneText:
-	text "BLAINE: My fire"
-	line "#MON will be"
+	text "SZALAY: My fire"
+	line "#MON are"
+	cont "grinding XP."
 
-	para "even stronger."
-	line "Just you watch!"
+	para "Next time, I am"
+	line "overleveled. Like"
+	cont "MR.BABCOCK."
 	done
 
 SeafoamGymGuideWinText:

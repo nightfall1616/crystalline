@@ -98,66 +98,52 @@ EcruteakPokecenter1FPlayerMovement1:
 	step_end
 
 EcruteakPokecenter1F_BillText1:
-	text "Hi, I'm BILL. And"
-	line "who are you?"
+	text "Hi. I'm POLO."
+	line "SPECIALIST POLO."
 
-	para "Hmm, <PLAYER>, huh?"
-	line "You've come at the"
-	cont "right time."
+	para "And you are…"
+	line "<PLAYER>? Hm."
+
+	para "Good timing."
 	done
 
 EcruteakPokecenter1F_BillText2:
 	text "I just finished"
-	line "adjustments on my"
+	line "calibrating my"
 	cont "TIME CAPSULE."
 
-	para "You know that"
-	line "#MON can be"
-	cont "traded, right?"
+	para "It lets you trade"
+	line "#MON with the"
+	cont "past."
 
-	para "My TIME CAPSULE"
-	line "was developed to"
+	para "KANTO, three years"
+	line "back. Your era,"
+	cont "I think."
 
-	para "enable trades with"
-	line "the past."
+	para "One rule: nothing"
+	line "that didn't exist"
+	cont "back then."
 
-	para "But you can't send"
-	line "anything that"
+	para "No new moves. No"
+	line "new #MON."
 
-	para "didn't exist in"
-	line "the past."
+	para "Send the past"
+	line "something it"
+	cont "can't parse, and"
+	cont "the PC crashes."
 
-	para "If you did, the PC"
-	line "in the past would"
-	cont "have a breakdown."
+	para "Paradoxes are bad"
+	line "for hardware."
 
-	para "So you have to"
-	line "remove anything"
+	para "Tomorrow, every"
+	line "#MON CENTER"
+	cont "will have one."
 
-	para "that wasn't around"
-	line "in the past."
+	para "I need to get"
+	line "back to GOLDENROD."
 
-	para "Put simply, no"
-	line "sending new moves"
-
-	para "or new #MON in"
-	line "the TIME CAPSULE."
-
-	para "Don't you worry."
-	line "I'm done with the"
-	cont "adjustments."
-
-	para "Tomorrow, TIME"
-	line "CAPSULES will be"
-
-	para "running at all"
-	line "#MON CENTERS."
-
-	para "I have to hurry on"
-	line "back to GOLDENROD"
-	cont "and see my folks."
-
-	para "Buh-bye!"
+	para "Specialists don't"
+	line "get days off."
 	done
 
 EcruteakPokecenter1FPokefanMText:

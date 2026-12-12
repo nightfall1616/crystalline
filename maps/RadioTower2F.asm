@@ -595,7 +595,7 @@ RadioTower2FBuenaPasswordIsHelpText:
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "BUENA: Your BLUE"
+	text "BUENA: Your Anders"
 	line "CARD's full."
 
 	para "Trade it in for a"

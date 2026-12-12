@@ -107,37 +107,36 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "BILL: Hi, <PLAYER>!"
-	line "Do us a favor and"
-	cont "take this EEVEE."
+	text "POLO: Hi, <PLAYER>."
+	line "I need a favor."
 
-	para "It came over when"
-	line "I was adjusting"
+	para "This EEVEE came"
+	line "through while I"
+	cont "was calibrating"
 	cont "the TIME CAPSULE."
 
-	para "Someone has to"
-	line "take care of it,"
+	para "Origin unknown."
+	line "Possibly from the"
+	cont "past."
 
-	para "but I don't like"
-	line "being outside."
+	para "It needs someone"
+	line "to care for it."
 
-	para "Can I count on you"
-	line "to play with it,"
-	cont "<PLAYER>?"
+	para "I'm… not good"
+	line "with living"
+	cont "things."
+
+	para "Will you take it,"
+	line "<PLAYER>?"
 	done
 
 BillImCountingOnYouText:
-	text "BILL: I knew you'd"
-	line "come through!"
+	text "POLO: Good."
+	line "Logical choice."
 
-	para "Way to go! You're"
-	line "the real deal!"
-
-	para "OK, I'm counting"
-	line "on you."
-
-	para "Take good care of"
-	line "it!"
+	para "Take care of it."
+	line "I'll be checking"
+	cont "the logs."
 	done
 
 ReceivedEeveeText:
@@ -146,39 +145,45 @@ ReceivedEeveeText:
 	done
 
 BillEeveeMayEvolveText:
-	text "BILL: Mr.Babcock"
-	line "claims EEVEE may"
+	text "POLO: Mr.Babcock"
+	line "says EEVEE might"
+	cont "evolve in ways"
+	cont "nobody's seen."
 
-	para "evolve in new and"
-	line "unknown ways."
+	para "Unverified. But"
+	line "he's usually"
+	cont "right."
 	done
 
 BillPartyFullText:
-	text "Whoa, wait. You"
-	line "can't carry any"
-	cont "more #MON."
+	text "Your party's at"
+	line "capacity. Make"
+	cont "room first."
 	done
 
 BillNoEeveeText:
-	text "Oh… Now what to"
-	line "do?"
+	text "Oh. Hm."
+	line "Now what?"
 	done
 
 BillPopWontWorkText:
-	text "BILL: My pop, he"
-	line "won't work. All he"
+	text "POLO: My dad"
+	line "spends all day at"
+	cont "the GAME CORNER."
 
-	para "does is goof off"
-	line "all day long."
+	para "He calls it"
+	line "research."
 
-	para "He's getting to be"
-	line "a real headache…"
+	para "It isn't."
 	done
 
 BillsMomText_BeforeEcruteak:
 	text "Oh, you collect"
 	line "#MON? My son"
-	cont "BILL is an expert."
+	cont "POLO is an expert."
+
+	para "A SPECIALIST, he"
+	line "calls it."
 
 	para "He just got called"
 	line "to the #MON"
@@ -198,7 +203,7 @@ BillsMomText_AfterEcruteak:
 	line "once known as a"
 
 	para "#MANIAC."
-	line "BILL must have"
+	line "POLO must have"
 
 	para "taken after his"
 	line "father."
@@ -214,7 +219,7 @@ BillsYoungerSisterUsefulNumberText:
 
 RecordedBillsNumberText:
 	text "<PLAYER> recorded"
-	line "BILL's number."
+	line "POLO's number."
 	done
 
 BillsYoungerSisterRefusedNumberText:
@@ -223,7 +228,7 @@ BillsYoungerSisterRefusedNumberText:
 	cont "storage system."
 
 	para "I was going to"
-	line "give you BILL's"
+	line "give you POLO's"
 	cont "number…"
 	done
 
@@ -234,7 +239,7 @@ BillsYoungerSisterPhoneFullText:
 
 BillsYoungerSisterStorageSystemText:
 	text "My big brother"
-	line "BILL made the PC"
+	line "POLO made the PC"
 
 	para "#MON storage"
 	line "system."

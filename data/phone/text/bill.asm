@@ -1,46 +1,43 @@
 BillPhoneMornGreetingText:
-	text "Good morning!"
+	text "Good morning."
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
+	para "This is SPECIALIST"
+	line "POLO's STORAGE"
 
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "SYSTEM HOTLINE."
 	done
 
 BillPhoneDayGreetingText:
-	text "Good day!"
+	text "Good day."
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
+	para "This is SPECIALIST"
+	line "POLO's STORAGE"
 
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "SYSTEM HOTLINE."
 	done
 
 BillPhoneNiteGreetingText:
-	text "Good evening!"
+	text "Good evening."
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
+	para "This is SPECIALIST"
+	line "POLO's STORAGE"
 
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "SYSTEM HOTLINE."
 	done
 
 BillPhoneGenericText:
 	text "Who's calling?"
 
 	para "<PLAY_G>, is it?"
-	line "Hang on a sec…"
+	line "Pulling up your"
+	cont "file…"
 
 	para "<……>"
 	line "<……>"
 	done
 
 BillPhoneNotFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "Scan complete."
 
 	para "<PLAY_G>, your BOX"
 	line "has room for @"
@@ -48,13 +45,12 @@ BillPhoneNotFullText:
 	text_start
 	cont "more #MON."
 
-	para "Get out there and"
-	line "fill it up!"
+	para "Plenty of storage."
+	line "Go use it."
 	done
 
 BillPhoneNearlyFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "Scan complete."
 
 	para "<PLAY_G>, your BOX"
 	line "has room for only"
@@ -62,40 +58,37 @@ BillPhoneNearlyFullText:
 	text_ram wStringBuffer3
 	text " more #MON."
 
-	para "Maybe you should"
-	line "switch your BOX."
+	para "Recommendation:"
+	line "switch BOXES soon."
 	done
 
 BillPhoneFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "Scan complete."
 
 	para "<PLAY_G>, your BOX"
-	line "is full!"
+	line "is at capacity."
 
-	para "You'll have to"
-	line "switch BOXES if"
-
-	para "you want to catch"
-	line "more #MON."
+	para "Switch BOXES, or"
+	line "new catches will"
+	cont "have nowhere to"
+	cont "go."
 	done
 
 BillPhoneNewlyFullText:
-	text "Hi, <PLAY_G>?"
-	line "It's me, BILL!"
+	text "<PLAY_G>?"
+	line "SPECIALIST POLO."
 
-	para "Thanks for using"
-	line "my STORAGE SYSTEM."
+	para "Automated alert:"
+	line "your last #MON"
+	cont "filled your BOX."
 
-	para "That last #MON"
-	line "you sent filled"
-	cont "your BOX up."
+	para "Switch BOXES"
+	line "before you catch"
+	cont "anything else."
 
-	para "You'll have to"
-	line "switch BOXES if"
+	para "…That wasn't"
+	line "automated. I just"
+	cont "wanted to check."
 
-	para "you want to catch"
-	line "more #MON."
-
-	para "Bye now!"
+	para "Bye."
 	done

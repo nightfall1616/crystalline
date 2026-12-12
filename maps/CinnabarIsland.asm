@@ -46,7 +46,7 @@ CinnabarIslandBlueText:
 	line "to see that you're"
 	cont "a trainer…"
 
-	para "My name's BLUE."
+	para "My name's Anders."
 
 	para "I was once the"
 	line "CHAMPION, although"
@@ -54,7 +54,7 @@ CinnabarIslandBlueText:
 	para "it was for only a"
 	line "short time…"
 
-	para "That meddling RED"
+	para "That meddling J"
 	line "did me in…"
 
 	para "Anyway, what do"
@@ -115,7 +115,7 @@ CinnabarIslandGymSignText:
 	line "relocated to SEA-"
 	cont "FOAM ISLANDS."
 
-	para "BLAINE"
+	para "SZALAY"
 	done
 
 CinnabarIslandSignText:

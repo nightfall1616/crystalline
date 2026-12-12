@@ -71,7 +71,7 @@ CeladonEusine:
 	step_end
 
 CeladonPokecenter1FCooltrainerFText:
-	text "ERIKA is a master"
+	text "STATIC is a master"
 	line "of grass #MON."
 
 	para "She'll make you"

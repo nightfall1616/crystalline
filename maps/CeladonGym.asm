@@ -111,42 +111,47 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "ERIKA: Hello…"
-	line "Lovely weather,"
+	text "STATIC: Oh…"
+	line "Hello there."
 
-	para "isn't it?"
-	line "It's so pleasant…"
+	para "Sorry. I was in"
+	line "sleep mode."
 
-	para "…I'm afraid I may"
-	line "doze off…"
+	para "The sun in here"
+	line "is so warm. My"
+	cont "fans spin down…"
 
-	para "My name is ERIKA."
-	line "I am the LEADER of"
+	para "I'm STATIC."
+	line "LEADER of the"
 	cont "CELADON GYM."
 
-	para "…Oh? All the way"
-	line "from JOHTO, you"
-	cont "say? How nice…"
+	para "…<PLAY_G>?"
+	line "From JOHTO?"
 
-	para "Oh. I'm sorry, I"
-	line "didn't realize"
+	para "I've read about"
+	line "you. The PIKACHU"
+	cont "run. Three years"
+	cont "ago."
 
-	para "that you wished to"
-	line "challenge me."
+	para "I wanted to see"
+	line "it in person."
 
-	para "Very well, but I"
-	line "shall not lose."
+	para "Very well. I am"
+	line "awake now."
+
+	para "And I shall not"
+	line "lose."
 	done
 
 ErikaBeatenText:
-	text "ERIKA: Oh!"
-	line "I concede defeat…"
+	text "STATIC: Oh!"
+	line "Signal lost…"
 
-	para "You are remarkably"
-	line "strong…"
+	para "That was"
+	line "remarkable."
 
-	para "I shall give you"
-	line "RAINBOWBADGE…"
+	para "Here. The"
+	line "RAINBOWBADGE."
 	done
 
 PlayerReceivedRainbowBadgeText:
@@ -155,36 +160,38 @@ PlayerReceivedRainbowBadgeText:
 	done
 
 ErikaExplainTMText:
-	text "ERIKA: That was a"
+	text "STATIC: That was a"
 	line "delightful match."
 
-	para "I felt inspired."
-	line "Please, I wish you"
-	cont "to have this TM."
+	para "I'd like you to"
+	line "have this TM."
 
 	para "It is GIGA DRAIN."
 
-	para "It is a wonderful"
-	line "move that drains"
+	para "It drains half"
+	line "the damage dealt"
+	cont "to heal your"
+	cont "#MON."
 
-	para "half the damage it"
-	line "inflicts to heal"
-	cont "your #MON."
+	para "Like charging off"
+	line "of someone else's"
+	cont "battery."
 
-	para "Please use it if"
-	line "it pleases you…"
+	para "…That's a joke."
+	line "I'm learning."
 	done
 
 ErikaAfterBattleText:
-	text "ERIKA: Losing"
-	line "leaves a bitter"
-	cont "aftertaste…"
+	text "STATIC: Losing"
+	line "doesn't bother me."
 
-	para "But knowing that"
-	line "there are strong"
+	para "It's data."
+	line "And I learn from"
+	cont "every data point."
 
-	para "trainers spurs me"
-	line "to do better…"
+	para "Next time, I'll"
+	line "be the one who"
+	cont "surprises you."
 	done
 
 LassMichelleSeenText:
@@ -231,15 +238,17 @@ BeautyJuliaBeatenText:
 	done
 
 BeautyJuliaAfterBattleText:
-	text "How do I go about"
-	line "becoming ladylike"
-	cont "like ERIKA?"
+	text "How do I get hair"
+	line "like STATIC's?"
+
+	para "It's all fuzzy and"
+	line "it crackles!"
 	done
 
 TwinsJoAndZoe1SeenText:
 	text "We'll show you"
 	line "#MON moves that"
-	cont "ERIKA taught us!"
+	cont "STATIC taught us!"
 	done
 
 TwinsJoAndZoe1BeatenText:
@@ -247,13 +256,13 @@ TwinsJoAndZoe1BeatenText:
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "ERIKA will get you"
-	line "back for us!"
+	text "STATIC will get"
+	line "you back for us!"
 	done
 
 TwinsJoAndZoe2SeenText:
 	text "We're going to"
-	line "protect ERIKA!"
+	line "protect STATIC!"
 	done
 
 TwinsJoAndZoe2BeatenText:
@@ -261,7 +270,7 @@ TwinsJoAndZoe2BeatenText:
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "ERIKA is much,"
+	text "STATIC is much,"
 	line "much stronger!"
 	done
 
